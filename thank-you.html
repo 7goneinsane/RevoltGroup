@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171717" />
+  <meta name="description" content="Thank you for contacting Revolt Group. We will be in touch soon." />
+  <title>Thank You | Revolt Group</title>
+  <link rel="icon" type="image/webp" href="Image/Logo-White.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light;
+      --orange: #FF6500;
+      --yellow: #FFC400;
+      --charcoal: #171717;
+      --body: #4A4A4A;
+      --light: #F5F5F5;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background: var(--light);
+      color: var(--charcoal);
+      font-family: 'Inter', sans-serif;
+    }
+
+    .page {
+      display: grid;
+      min-height: 100vh;
+      place-items: center;
+      padding: 32px 20px;
+      border-left: 10px solid var(--orange);
+    }
+
+    .card {
+      width: min(100%, 760px);
+      padding: clamp(32px, 7vw, 72px);
+      background: #fff;
+      border: 1px solid #e8e8e8;
+      box-shadow: 0 24px 70px rgba(23, 23, 23, .08);
+      text-align: center;
+    }
+
+    .logo {
+      display: block;
+      width: min(100%, 300px);
+      height: auto;
+      margin: 0 auto 36px;
+    }
+
+    .check {
+      display: grid;
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 22px;
+      place-items: center;
+      border-radius: 50%;
+      background: #fff2e8;
+      color: var(--orange);
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(36px, 7vw, 62px);
+      font-weight: 900;
+      letter-spacing: -.04em;
+      line-height: 1.08;
+      text-transform: uppercase;
+    }
+
+    h1 span {
+      color: var(--orange);
+    }
+
+    .message {
+      max-width: 520px;
+      margin: 20px auto 0;
+      color: var(--body);
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .next-step {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 28px 0 0;
+      color: var(--charcoal);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .next-step::before {
+      width: 28px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--yellow), var(--orange));
+      content: '';
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 50px;
+      align-items: center;
+      justify-content: center;
+      padding: 0 24px;
+      border: 2px solid var(--charcoal);
+      background: var(--charcoal);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: background .2s ease, border-color .2s ease, transform .2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button-primary {
+      border-color: var(--orange);
+      background: var(--orange);
+    }
+
+    .button-primary:hover {
+      border-color: #E55A00;
+      background: #E55A00;
+    }
+
+    .button-secondary:hover {
+      background: #303030;
+    }
+
+    .tagline {
+      margin: 42px 0 0;
+      color: #777;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .tagline span {
+      color: var(--orange);
+    }
+
+    @media (max-width: 520px) {
+      .page {
+        padding: 16px 12px;
+        border-left-width: 6px;
+      }
+
+      .card {
+        padding: 36px 22px;
+      }
+
+      .logo {
+        width: min(100%, 250px);
+        margin-bottom: 30px;
+      }
+
+      .message {
+        font-size: 15px;
+      }
+
+      .actions {
+        flex-direction: column;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="thank-you-title">
+      <a href="index.html" aria-label="Revolt Group home">
+        <img class="logo" src="Image/Logo.webp" alt="Revolt Group Electrical and Ventilation Solutions" />
+      </a>
+      <div class="check" aria-hidden="true">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="m5 12 4 4L19 6"></path>
+        </svg>
+      </div>
+      <p class="eyebrow">Enquiry received</p>
+      <h1 id="thank-you-title">Thank <span>you!</span></h1>
+      <p class="message">Thanks for reaching out to Revolt Group. Your message is on its way, and our team will be in touch within one business day.</p>
+      <p class="next-step">Powering your space starts here.</p>
+      <div class="actions">
+        <a class="button button-primary" href="index.html">Back to home</a>
+        <a class="button button-secondary" href="tel:+64224548403">Call us: +64 22 454 8403</a>
+      </div>
+      <p class="tagline">Electrical <span>&amp;</span> ventilation solutions</p>
+    </section>
+  </main>
+</body>
+
+</html>
