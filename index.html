@@ -20,6 +20,8 @@
   <!-- Brand fonts: Montserrat (headings) + Inter (body) -->
   <link href="https://fonts.googleapis.com" rel="preconnect" />
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+  <!-- Step 2: Add the Web3Forms script -->
+<script src="https://web3forms.com/client/script.js" async defer></script>
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@500;600;700;800;900&display=swap"
     rel="stylesheet" />
@@ -2312,7 +2314,8 @@
 
         <div class="contact-form">
           <div class="form-title">Request a Free Quote</div>
-          <form id="contactForm" action="https://formspree.io/f/mqejjnob" method="POST">
+          <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="50cdc931-2504-49fa-96ff-1168f7e2742c">
             <div class="form-row">
               <div class="form-group"><label for="fname">First Name *</label><input id="fname" name="first_name"
                   placeholder="John" required="" type="text" /></div>
@@ -2346,7 +2349,9 @@
                 <option>Other</option>
               </select>
             </div>
-            <button class="btn btn-primary" style="width:100%;justify-content:center;font-size:14px" type="submit">
+
+            <div class="h-captcha" data-captcha="true"></div>
+            <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center;font-size:14px" type="submit">
               <svg fill="none" height="16" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="16">
                 <line x1="22" x2="11" y1="2" y2="13"></line>
                 <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
