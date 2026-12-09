@@ -2078,7 +2078,7 @@
       }
 
       .btn {
-        min-width: 100%;
+        min-width: 190px;
         justify-content: center
       }
 
@@ -3254,7 +3254,8 @@
           document.getElementById('formSuccess').style.display = 'block';
           if (typeof gtag === 'function') gtag('event', 'generate_lead', { event_category: 'form', event_label: 'quote_request' });
         })
-        .catch(function () {
+        .catch(function (err) {
+          console.error('Enquiry form failed:', err && err.message ? err.message : err);
           formError.style.display = 'block';
           btn.disabled = false; btn.removeAttribute('aria-busy');
         });
