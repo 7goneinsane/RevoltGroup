@@ -1,594 +1,3371 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Engineers -- Website Template </title>
-    <link rel="stylesheet" href="style/style.css">
-    <link rel="stylesheet" href="style/media.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <script src="https://code.jquery.com/jquery-3.6.4.js" integrity="sha256-a9jBBRygX1Bh5lt8GZjXDzyOB+bWve9EiO7tROUtj/E=" crossorigin="anonymous"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
-    
+  <meta charset="utf-8" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Revolt Group Electrical &amp; Ventilation Ltd</title>
+  <link rel="icon" type="image/png" href="Image/Logo-White.webp" />
+
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N9S4FSK5"></script>
+  <script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date());</script>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5T93G84S"></script>
+  <script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date());</script>
+
+  <!-- Brand fonts: Montserrat (headings) + Inter (body) -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+     REVOLT GROUP – BRAND GUIDELINE v1.0 (Revolution Hub)
+     White 50% · Charcoal 30% · Electric Orange 10%
+     Golden Yellow 5% · Amber 3% · Red Orange 2%
+  ============================================================ */
+    :root {
+      --orange: #FF6500;
+      /* Electric orange – CTAs, highlights */
+      --orange-dark: #E55A00;
+      /* hover */
+      --amber: #FF9800;
+      /* supporting warm accent */
+      --yellow: #FFC400;
+      /* energy / stars */
+      --red: #FF3C00;
+      /* small details */
+      --charcoal: #171717;
+      /* headlines, structure, dark sections */
+      --charcoal2: #242424;
+      /* cards on dark */
+      --charcoal3: #2E2E2E;
+      --white: #FFFFFF;
+      --light: #F5F5F5;
+      /* alternate light sections */
+      --line: #E6E6E6;
+      --glow: rgba(255, 101, 0, .35);
+
+      /* Context colours (light by default) */
+      --h: #171717;
+      /* headings */
+      --t: #4A4A4A;
+      /* body text */
+      --t-strong: #171717;
+    }
+
+    /* Dark (charcoal) areas flip the text colours */
+    .topbar,
+    .hero,
+    .work-section,
+    footer,
+    .mobile-menu,
+    .mbox,
+    .stats-panel {
+      --h: #FFFFFF;
+      --t: #CFCFCF;
+      --t-strong: #FFFFFF;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--t);
+      overflow-x: hidden;
+      line-height: 1.6
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5 {
+      font-family: 'Montserrat', sans-serif;
+      letter-spacing: 0
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit
+    }
+
+    img {
+      max-width: 100%
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px
+    }
+
+    .section {
+      padding: 100px 0
+    }
+
+    /* =====================================
+   GOOGLE REVIEWS - HERO SECTION
+===================================== */
+
+    .hero-google-reviews {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 18px;
+      margin-top: 28px;
+      padding: 0;
+      width: fit-content;
+      max-width: 100%;
+      background: transparent;
+    }
+
+    /* Google G Logo */
+    .google-review-logo {
+      font-family: Arial, sans-serif;
+      font-size: 43px;
+      font-weight: 800;
+      line-height: 1;
+      background: conic-gradient(from -45deg,
+          #4285F4 0deg 90deg,
+          #34A853 90deg 180deg,
+          #FBBC05 180deg 250deg,
+          #EA4335 250deg 315deg,
+          #4285F4 315deg 360deg);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      flex-shrink: 0;
+    }
+
+    /* Review Text */
+    .google-review-text {
+      display: flex;
+      align-items: center;
+    }
+
+    .google-review-text span {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--white, #ffffff);
+      text-transform: uppercase;
+      white-space: nowrap;
+      letter-spacing: -0.4px;
+    }
+
+    /* Review Stars */
+    .google-review-stars {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #FF6500;
+      font-size: 27px;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .google-review-stars span {
+      display: inline-block;
+    }
+
+    /* Tablet */
+    @media (max-width: 991px) {
+      .hero-google-reviews {
+        gap: 14px;
+        margin-top: 24px;
+      }
+
+      .google-review-logo {
+        font-size: 38px;
+      }
+
+      .google-review-text span {
+        font-size: 16px;
+      }
+
+      .google-review-stars {
+        font-size: 23px;
+        gap: 6px;
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 480px) {
+      .hero-google-reviews {
+        gap: 10px;
+        margin-top: 22px;
+        flex-wrap: wrap;
+      }
+
+      .google-review-logo {
+        font-size: 34px;
+      }
+
+      .google-review-text span {
+        font-size: 13px;
+      }
+
+      .google-review-stars {
+        font-size: 20px;
+        gap: 4px;
+      }
+    }
+
+
+    .tag {
+      display: inline-block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--orange);
+      border: 1px solid var(--orange);
+      padding: 5px 14px;
+      margin-bottom: 16px
+    }
+
+    .section-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(28px, 4.2vw, 46px);
+      font-weight: 800;
+      color: var(--h);
+      text-transform: uppercase;
+      line-height: 1.15;
+      margin-bottom: 16px
+    }
+
+    .section-title span {
+      color: var(--orange)
+    }
+
+    .section-desc {
+      font-size: 17px;
+      font-weight: 400;
+      color: var(--t);
+      max-width: 580px;
+      line-height: 1.7
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 15px 32px;
+      border: none;
+      cursor: pointer;
+      transition: all .3s ease;
+      position: relative;
+      overflow: hidden
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: #fff
+    }
+
+    .btn-primary:hover {
+      background: var(--orange-dark);
+      box-shadow: 0 0 28px var(--glow);
+      transform: translateY(-2px)
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1.5px solid rgba(255, 255, 255, .55)
+    }
+
+    .btn-outline:hover {
+      border-color: var(--orange);
+      color: var(--amber);
+      box-shadow: 0 0 20px var(--glow);
+      transform: translateY(-2px)
+    }
+
+    /* TOP BAR */
+    .topbar {
+      background: var(--charcoal);
+      border-bottom: 3px solid var(--orange);
+      padding: 10px 0
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    .topbar-contact {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap
+    }
+
+    .topbar-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--t);
+      transition: color .2s
+    }
+
+    .topbar-item:hover {
+      color: var(--amber)
+    }
+
+    .topbar-item svg {
+      flex-shrink: 0
+    }
+
+    /* NAVBAR (white) */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, .97);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--line);
+      transition: all .3s
+    }
+
+    .navbar.scrolled {
+      box-shadow: 0 4px 24px rgba(0, 0, 0, .12)
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 84px
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center
+    }
+
+    .nav-logo img {
+      height: 64px;
+      width: auto;
+      display: block
+    }
+
+    /* brand rule: min 240px wide on digital */
+    .nav-links {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      gap: 2px
+    }
+
+    .nav-links a {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .02em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      padding: 8px 12px;
+      border-radius: 4px;
+      transition: all .2s;
+      position: relative
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 2px;
+      left: 12px;
+      right: 12px;
+      height: 2px;
+      background: var(--orange);
+      transform: scaleX(0);
+      transition: transform .2s
+    }
+
+    .nav-links a:hover {
+      color: var(--orange)
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1)
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 8px;
+      border: none;
+      background: none
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--charcoal);
+      transition: all .3s
+    }
+
+    /* HERO (charcoal) */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      background: var(--charcoal)
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none
+    }
+
+    .hero-glow-1,
+    .hero-glow-2 {
+      display: none
+    }
+
+    .hero-line {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--orange), transparent);
+      opacity: .7
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      padding: 120px 0 80px
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 101, 0, .12);
+      border: 1px solid rgba(255, 101, 0, .45);
+      padding: 8px 16px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 28px
+    }
+
+    .hero-badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--amber);
+      animation: blink 1.5s ease-in-out infinite
+    }
+
+    @keyframes blink {
+
+      0%,
+      100% {
+        opacity: 1
+      }
+
+      50% {
+        opacity: .3
+      }
+    }
+
+    .hero-title {
+      font-size: clamp(40px, 6vw, 72px);
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: #fff;
+      margin-bottom: 28px
+    }
+
+    .hero-title .blue {
+      color: var(--orange)
+    }
+
+    .hero-title .outline {
+      -webkit-text-stroke: 2px #fff;
+      color: transparent
+    }
+
+    .hero-desc {
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--t);
+      max-width: 520px;
+      margin-bottom: 40px;
+      line-height: 1.75
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 30px
+    }
+
+    .hero-stats {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap
+    }
+
+    .hero-stat {
+      display: flex;
+      flex-direction: column;
+      gap: 2px
+    }
+
+    .hero-stat-num {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 34px;
+      font-weight: 900;
+      color: #fff;
+      line-height: 1
+    }
+
+    .hero-stat-num span {
+      color: var(--orange)
+    }
+
+    .hero-stat-label {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--t)
+    }
+
+    .hero-divider {
+      width: 1px;
+      height: 40px;
+      background: rgba(255, 255, 255, .2)
+    }
+
+    .hero-right {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px
+    }
+
+    .hero-card {
+      background: var(--charcoal2);
+      border: 1px solid rgba(255, 255, 255, .1);
+      padding: 28px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: all .3s;
+      position: relative;
+      overflow: hidden
+    }
+
+    .hero-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--orange);
+      transform: scaleX(0);
+      transition: transform .3s
+    }
+
+    .hero-card:hover {
+      border-color: rgba(255, 101, 0, .6);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, .4), 0 0 20px var(--glow)
+    }
+
+    .hero-card:hover::before {
+      transform: scaleX(1)
+    }
+
+    .hero-card-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(255, 101, 0, .15);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .hero-card-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #fff
+    }
+
+    .hero-card-desc {
+      font-size: 13px;
+      color: var(--t);
+      line-height: 1.5
+    }
+
+    /* SERVICES STRIP (orange) */
+    .services-strip {
+      background: var(--orange);
+      padding: 0;
+      overflow: hidden
+    }
+
+    .strip-inner {
+      display: flex;
+      align-items: stretch;
+      border-left: 1px solid rgba(255, 255, 255, .2)
+    }
+
+    .strip-item {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 22px 24px;
+      border-right: 1px solid rgba(255, 255, 255, .2);
+      transition: background .2s
+    }
+
+    .strip-item:hover {
+      background: rgba(255, 255, 255, .12)
+    }
+
+    .strip-item-icon {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, .2);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .strip-item-text {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      color: #fff
+    }
+
+    /* ABOUT (white) */
+    .about {
+      background: var(--white)
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.4fr .6fr;
+      gap: 80px;
+      align-items: stretch
+    }
+
+    .about-image-wrap {
+      position: relative;
+      height: 100%;
+      display: flex;
+      flex-direction: column
+    }
+
+    .about-img-main {
+      width: 100%;
+      height: 100%;
+      flex: 1;
+      min-height: 420px;
+      display: block;
+      overflow: hidden;
+      position: relative;
+      border-bottom: 5px solid var(--orange)
+    }
+
+    .about-img-main img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center
+    }
+
+    .about-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 32px 0
+    }
+
+    .about-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 16px;
+      color: var(--charcoal);
+      font-weight: 500
+    }
+
+    .about-check {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      background: rgba(255, 101, 0, .1);
+      border: 1px solid var(--orange);
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    /* SERVICES (light grey) */
+    .services {
+      background: var(--light)
+    }
+
+    .services-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 60px;
+      gap: 12px;
+      flex-wrap: wrap;
+      text-align: center
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px
+    }
+
+    .service-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, .05);
+      padding: 36px 28px;
+      position: relative;
+      overflow: hidden;
+      transition: all .35s;
+      cursor: default;
+      text-align: center
+    }
+
+    .service-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: var(--orange);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .35s
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--orange);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, .12)
+    }
+
+    .service-card:hover::after {
+      transform: scaleX(1)
+    }
+
+    .service-card-num {
+      display: none
+    }
+
+    .service-card-icon {
+      width: 58px;
+      height: 58px;
+      background: rgba(255, 101, 0, .1);
+      border: 1px solid rgba(255, 101, 0, .3);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      transition: all .3s
+    }
+
+    .service-card:hover .service-card-icon {
+      background: rgba(255, 101, 0, .2);
+      box-shadow: 0 0 16px var(--glow)
+    }
+
+    .service-card-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 17px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--h);
+      margin-bottom: 12px
+    }
+
+    .service-card-desc {
+      font-size: 15px;
+      color: var(--t);
+      line-height: 1.65
+    }
+
+    /* WHY US (white) */
+    .why-us {
+      background: var(--white)
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center
+    }
+
+    .why-items {
+      display: flex;
+      flex-direction: column
+    }
+
+    .why-item {
+      display: flex;
+      gap: 24px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+      transition: all .3s
+    }
+
+    .why-item:first-child {
+      border-top: 1px solid var(--line)
+    }
+
+    .why-item:hover {
+      padding-left: 12px
+    }
+
+    .why-item-icon {
+      flex-shrink: 0;
+      width: 52px;
+      height: 52px;
+      background: rgba(255, 101, 0, .1);
+      border: 1px solid rgba(255, 101, 0, .3);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all .3s
+    }
+
+    .why-item:hover .why-item-icon {
+      background: rgba(255, 101, 0, .2);
+      box-shadow: 0 0 16px var(--glow)
+    }
+
+    .why-item-content {
+      flex: 1
+    }
+
+    .why-item-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--h);
+      margin-bottom: 6px
+    }
+
+    .why-item-desc {
+      font-size: 15px;
+      color: var(--t);
+      line-height: 1.6
+    }
+
+    .stats-panel {
+      background: var(--charcoal);
+      border-bottom: 5px solid var(--orange);
+      padding: 48px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px
+    }
+
+    .stat-box {
+      display: flex;
+      flex-direction: column;
+      gap: 6px
+    }
+
+    .stat-box-num {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 46px;
+      font-weight: 900;
+      line-height: 1;
+      color: #fff
+    }
+
+    .stat-box-num span {
+      color: var(--orange)
+    }
+
+    .stat-box-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--t);
+      text-transform: uppercase;
+      letter-spacing: .06em
+    }
+
+    .stat-box-divider {
+      width: 40px;
+      height: 3px;
+      background: var(--orange);
+      margin-top: 4px
+    }
+
+    /* PROCESS (light grey) */
+    .process {
+      background: var(--light)
+    }
+
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+      margin-top: 64px
+    }
+
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 36px;
+      left: 12%;
+      right: 12%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--orange), var(--orange), transparent);
+      opacity: .5
+    }
+
+    .process-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+      padding: 0 16px
+    }
+
+    .process-step-num {
+      width: 72px;
+      height: 72px;
+      background: #fff;
+      border: 2px solid var(--orange);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--orange);
+      position: relative;
+      z-index: 1;
+      box-shadow: 0 0 16px var(--glow);
+      flex-shrink: 0
+    }
+
+    .process-step-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--h)
+    }
+
+    .process-step-desc {
+      font-size: 14px;
+      color: var(--t);
+      line-height: 1.6
+    }
+
+    /* OUR WORK (charcoal) */
+    .work-section {
+      background: var(--charcoal);
+      padding: 90px 0
+    }
+
+    .work-section .section-title {
+      color: #fff
+    }
+
+    .work-section .section-desc {
+      color: #CFCFCF
+    }
+
+    .work-slider-wrap {
+      position: relative;
+      margin-top: 52px;
+      overflow: hidden
+    }
+
+    .work-track {
+      display: flex;
+      gap: 16px;
+      transition: transform .5s cubic-bezier(.77, 0, .18, 1);
+      will-change: transform
+    }
+
+    .work-tile {
+      flex: 0 0 calc(25% - 12px);
+      aspect-ratio: 1/1;
+      overflow: hidden;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, .1);
+      background: var(--charcoal2)
+    }
+
+    .work-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .4s ease
+    }
+
+    .work-tile:hover img {
+      transform: scale(1.06)
+    }
+
+    .work-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(23, 23, 23, .9);
+      border: 1.5px solid rgba(255, 101, 0, .6);
+      color: #fff;
+      cursor: pointer;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all .22s
+    }
+
+    .work-arrow:hover {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #fff
+    }
+
+    .work-arrow-prev {
+      left: -6px
+    }
+
+    .work-arrow-next {
+      right: -6px
+    }
+
+    .work-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 26px
+    }
+
+    .work-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255, 101, 0, .25);
+      border: 1px solid rgba(255, 101, 0, .5);
+      cursor: pointer;
+      padding: 0;
+      transition: all .22s
+    }
+
+    .work-dot.on {
+      background: var(--orange);
+      transform: scale(1.35);
+      box-shadow: 0 0 8px rgba(255, 101, 0, .5)
+    }
+
+    .wlb {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9000;
+      background: rgba(0, 0, 0, .94);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 14px
+    }
+
+    .wlb.open {
+      display: flex
+    }
+
+    .wlb-img {
+      max-width: 90vw;
+      max-height: 82vh;
+      object-fit: contain;
+      display: block
+    }
+
+    .wlb-close {
+      position: fixed;
+      top: 18px;
+      right: 26px;
+      font-size: 36px;
+      color: #fff;
+      cursor: pointer;
+      background: none;
+      border: none;
+      opacity: .75;
+      line-height: 1
+    }
+
+    .wlb-close:hover {
+      opacity: 1
+    }
+
+    .wlb-nav {
+      display: flex;
+      gap: 14px
+    }
+
+    .wlb-btn {
+      background: var(--charcoal2);
+      border: 1px solid rgba(255, 101, 0, .5);
+      color: #fff;
+      padding: 10px 24px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all .2s
+    }
+
+    .wlb-btn:hover {
+      background: var(--orange);
+      color: #fff;
+      border-color: var(--orange)
+    }
+
+    .wlb-count {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      color: #CFCFCF;
+      letter-spacing: .12em
+    }
+
+    /* TESTIMONIALS (white) */
+    .testimonials {
+      background: var(--white)
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 64px
+    }
+
+    .testi-card {
+      background: var(--light);
+      border: 1px solid var(--line);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      transition: all .3s
+    }
+
+    .testi-card:hover {
+      border-color: var(--orange);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, .12)
+    }
+
+    .testi-stars {
+      display: flex;
+      gap: 4px;
+      color: var(--yellow);
+      font-size: 18px
+    }
+
+    .testi-text {
+      font-size: 15px;
+      color: var(--charcoal);
+      line-height: 1.7;
+      font-style: italic;
+      flex: 1
+    }
+
+    .testi-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line)
+    }
+
+    .testi-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0
+    }
+
+    .testi-name {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--h)
+    }
+
+    .testi-location {
+      font-size: 13px;
+      color: var(--t)
+    }
+
+    /* CONTACT (light grey) */
+    .contact {
+      background: var(--light)
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 32px
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start
+    }
+
+    .contact-item-icon {
+      flex-shrink: 0;
+      width: 52px;
+      height: 52px;
+      background: rgba(255, 101, 0, .1);
+      border: 1px solid rgba(255, 101, 0, .3);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .contact-item-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 4px
+    }
+
+    .contact-item-value {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--charcoal)
+    }
+
+    .contact-item-value a:hover {
+      color: var(--orange)
+    }
+
+    .contact-item-sub {
+      font-size: 13px;
+      color: var(--t);
+      margin-top: 2px
+    }
+
+    .contact-form {
+      background: #fff;
+      border: 1px solid var(--line);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, .05);
+      padding: 44px
+    }
+
+    .form-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 32px
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px
+    }
+
+    .form-group label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--charcoal)
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      background: var(--light);
+      border: 1px solid #D9D9D9;
+      color: var(--charcoal);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      padding: 14px 16px;
+      outline: none;
+      transition: border-color .2s, box-shadow .2s;
+      width: 100%
+    }
+
+    .form-group select option {
+      background: #fff;
+      color: var(--charcoal)
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: #8A8A8A
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(255, 101, 0, .2)
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px
+    }
+
+    .map-embed {
+      width: 100%;
+      height: 100%;
+      border: 1px solid var(--line);
+      background: #fff;
+      margin-top: 20px;
+      overflow: hidden
+    }
+
+    .map-embed iframe {
+      width: 100%;
+      height: 100%;
+      border: none
+    }
+
+    /* Form validation */
+    .form-group input.fld-invalid,
+    .form-group select.fld-invalid,
+    .form-group textarea.fld-invalid {
+      border-color: #e03c3c !important;
+      box-shadow: 0 0 0 3px rgba(224, 60, 60, .2) !important
+    }
+
+    .form-group input.fld-valid {
+      border-color: #2ec46e !important;
+      box-shadow: 0 0 0 3px rgba(46, 196, 110, .15) !important
+    }
+
+    .fld-msg {
+      font-size: 12px;
+      margin-top: 5px;
+      display: none;
+      font-family: 'Inter', sans-serif
+    }
+
+    .fld-msg.show-err {
+      display: block;
+      color: #e03c3c
+    }
+
+    .fld-msg.show-ok {
+      display: block;
+      color: #1f9d55
+    }
+
+    /* FOOTER (charcoal) */
+    footer {
+      background: var(--charcoal);
+      border-top: 4px solid var(--orange)
+    }
+
+    .footer-top {
+      padding: 70px 0 48px;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 20px
+    }
+
+    .footer-brand img {
+      width: 260px;
+      max-width: 100%;
+      height: auto;
+      display: block
+    }
+
+    .footer-desc {
+      font-size: 15px;
+      color: var(--t);
+      line-height: 1.7;
+      max-width: 300px
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 12px
+    }
+
+    .social-link {
+      width: 40px;
+      height: 40px;
+      background: var(--charcoal2);
+      border: 1px solid rgba(255, 255, 255, .15);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all .2s;
+      color: #fff
+    }
+
+    .social-link:hover {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #fff;
+      box-shadow: 0 0 14px var(--glow)
+    }
+
+    .footer-col-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: #fff;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--orange);
+      display: inline-block
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px
+    }
+
+    .footer-links li a {
+      font-size: 14px;
+      color: var(--t);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all .2s
+    }
+
+    .footer-links li a::before {
+      content: '›';
+      color: var(--orange);
+      font-size: 16px
+    }
+
+    .footer-links li a:hover {
+      color: var(--amber);
+      padding-left: 6px
+    }
+
+    .footer-contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px
+    }
+
+    .footer-contact-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--t)
+    }
+
+    .footer-contact-list li svg {
+      flex-shrink: 0;
+      margin-top: 2px
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, .12);
+      padding: 22px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    .footer-copy {
+      font-size: 13px;
+      color: var(--t)
+    }
+
+    .footer-copy span {
+      color: var(--orange)
+    }
+
+    /* MOBILE MENU (charcoal) */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: var(--charcoal);
+      flex-direction: column;
+      padding: 32px 24px;
+      gap: 20px;
+      transform: translateX(100%);
+      transition: transform .35s cubic-bezier(.77, 0, .18, 1);
+      overflow-y: auto
+    }
+
+    .mobile-menu.open {
+      transform: translateX(0);
+      display: flex
+    }
+
+    .mobile-menu-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .mobile-menu-header img {
+      width: 200px;
+      height: auto;
+      display: block
+    }
+
+    .mobile-close {
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 32px;
+      cursor: pointer;
+      padding: 4px
+    }
+
+    .mobile-nav {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1
+    }
+
+    .mobile-nav a {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #fff;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, .1);
+      transition: color .2s
+    }
+
+    .mobile-nav a:hover {
+      color: var(--amber)
+    }
+
+    .mob-call-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: rgba(255, 101, 0, .1);
+      border: 1.5px solid rgba(255, 101, 0, .5);
+      border-radius: 8px;
+      padding: 14px 18px;
+      transition: background .2s
+    }
+
+    .mob-call-bar:hover,
+    .mob-call-bar:active {
+      background: rgba(255, 101, 0, .2)
+    }
+
+    .mob-call-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: #CFCFCF
+    }
+
+    .mob-call-number {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 22px;
+      font-weight: 900;
+      color: #fff
+    }
+
+    .mob-call-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--orange);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 10px 20px;
+      border-radius: 4px;
+      margin-top: 4px;
+      width: fit-content
+    }
+
+    /* MODALS (charcoal) */
+    .moverlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 8000;
+      background: rgba(0, 0, 0, .88);
+      align-items: center;
+      justify-content: center;
+      padding: 16px
+    }
+
+    .moverlay.open {
+      display: flex
+    }
+
+    .mbox {
+      background: var(--charcoal);
+      border: 1px solid rgba(255, 101, 0, .4);
+      max-width: 740px;
+      width: 100%;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column
+    }
+
+    .mhead {
+      padding: 22px 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, .12);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-shrink: 0
+    }
+
+    .mtitle {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #fff
+    }
+
+    .mclose {
+      background: none;
+      border: none;
+      color: #CFCFCF;
+      font-size: 26px;
+      cursor: pointer;
+      transition: color .2s
+    }
+
+    .mclose:hover {
+      color: #fff
+    }
+
+    .mbody {
+      padding: 24px 28px;
+      overflow-y: auto;
+      flex: 1
+    }
+
+    .mbody h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--amber);
+      letter-spacing: .04em;
+      margin: 22px 0 7px
+    }
+
+    .mbody h2:first-child {
+      margin-top: 0
+    }
+
+    .mbody p,
+    .mbody li {
+      font-size: 14px;
+      color: #CFCFCF;
+      line-height: 1.78;
+      margin-bottom: 5px
+    }
+
+    .mbody ul {
+      padding-left: 20px;
+      margin-bottom: 10px
+    }
+
+    .mbody strong {
+      color: #fff
+    }
+
+    .mbody a {
+      color: var(--amber)
+    }
+
+    .mupdated {
+      font-size: 12px;
+      color: #CFCFCF;
+      opacity: .7;
+      margin-top: 20px;
+      font-style: italic
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    .fade-up {
+      animation: fadeUp .7s ease forwards
+    }
+
+    .delay-1 {
+      animation-delay: .1s;
+      opacity: 0
+    }
+
+    .delay-2 {
+      animation-delay: .2s;
+      opacity: 0
+    }
+
+    .delay-3 {
+      animation-delay: .35s;
+      opacity: 0
+    }
+
+    .delay-4 {
+      animation-delay: .5s;
+      opacity: 0
+    }
+
+    .delay-5 {
+      animation-delay: .65s;
+      opacity: 0
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:1100px) {
+      .nav-links a {
+        padding: 8px 8px;
+        font-size: 12px
+      }
+    }
+
+    @media(max-width:1024px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 36px
+      }
+
+      .process-steps {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .process-steps::before {
+        display: none
+      }
+    }
+
+    @media(max-width:900px) {
+      .work-tile {
+        flex: 0 0 calc(50% - 8px)
+      }
+
+      .services-strip {
+        overflow: hidden
+      }
+
+      .strip-inner {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        border-left: none !important
+      }
+
+      .strip-item {
+        width: 100%;
+        padding: 14px 16px !important;
+        gap: 10px !important;
+        border-right: none !important;
+        border-bottom: 1px solid rgba(255, 255, 255, .2) !important
+      }
+
+      .strip-item:nth-child(odd) {
+        border-right: 1px solid rgba(255, 255, 255, .2) !important
+      }
+
+      .strip-item-icon {
+        width: 32px !important;
+        height: 32px !important
+      }
+
+      .strip-item-icon svg {
+        width: 16px !important;
+        height: 16px !important
+      }
+
+      .strip-item-text {
+        font-size: 12px !important;
+        line-height: 1.2
+      }
+    }
+
+    @media(max-width:768px) {
+      .section {
+        padding: 58px 0 !important
+      }
+
+      .topbar {
+        display: none
+      }
+
+      .nav-links,
+      .nav-cta {
+        display: none
+      }
+
+      .hamburger {
+        display: flex
+      }
+
+      .nav-inner {
+        height: 72px
+      }
+
+      .nav-logo img {
+        height: 52px
+      }
+
+      .hero-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 88px 0 48px !important
+      }
+
+      .hero-right {
+        display: none
+      }
+
+      .hero-title {
+        font-size: clamp(34px, 9.5vw, 56px) !important
+      }
+
+      .hero-desc {
+        font-size: 15px !important;
+        margin-bottom: 28px !important
+      }
+
+      .hero-stats {
+        gap: 16px !important
+      }
+
+      .hero-stat-num {
+        font-size: 28px !important
+      }
+
+      .hero-divider {
+        height: 26px !important
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px !important;
+        margin-bottom: 32px !important
+      }
+
+      .btn {
+        min-width: 190px;
+        justify-content: center
+      }
+
+      .section-title {
+        font-size: clamp(24px, 7vw, 36px) !important
+      }
+
+      .container {
+        padding: 0 18px !important
+      }
+
+      .about-grid,
+      .why-grid,
+      .contact-grid {
+        grid-template-columns: 1fr !important;
+        gap: 32px
+      }
+
+      .about-img-main {
+        min-height: 250px !important
+      }
+
+      .services-grid,
+      .testimonials-grid,
+      .process-steps {
+        grid-template-columns: 1fr !important
+      }
+
+      .stats-panel {
+        padding: 22px !important;
+        gap: 18px !important;
+        grid-template-columns: 1fr 1fr !important
+      }
+
+      .stat-box-num {
+        font-size: 34px !important
+      }
+
+      .contact-form {
+        padding: 22px 16px !important
+      }
+
+      .form-row {
+        grid-template-columns: 1fr !important
+      }
+
+      .work-tile {
+        flex: 0 0 calc(50% - 8px) !important
+      }
+
+      .work-arrow-prev {
+        left: 2px !important
+      }
+
+      .work-arrow-next {
+        right: 2px !important
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr !important;
+        gap: 28px;
+        padding: 44px 0 28px !important
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center
+      }
+
+      .footer-social {
+        justify-content: center
+      }
+    }
+
+    @media(max-width:480px) {
+      .container {
+        padding: 0 14px !important
+      }
+
+      .section {
+        padding: 44px 0 !important
+      }
+
+      .hero-title {
+        font-size: clamp(30px, 10vw, 42px) !important
+      }
+
+      .work-tile {
+        flex: 0 0 100% !important
+      }
+
+      .stats-panel {
+        padding: 18px !important;
+        gap: 14px !important
+      }
+
+      .contact-form {
+        padding: 18px 12px !important
+      }
+    }
+
+    @media(max-width:400px) {
+      .strip-inner {
+        grid-template-columns: 1fr !important
+      }
+
+      .strip-item:nth-child(odd) {
+        border-right: none !important
+      }
+    }
+  </style>
 </head>
+
 <body>
-        <section class="bg-light">
-          <div class="container">
-            <div class="row">
-              <div class="d-none d-sm-none d-md-none d-lg-none d-xl-none d-xxl-flex align-items-center w-100"
-                style="height: 132px;">
-                <img src="images/logo.png.webp" height="50px" class="" alt="">
-                <div class="d-flex">
-                  <i class="fa-solid fa-location-dot fs-1" style="padding-left: 150px; color: #ff5e15;"></i>
-                </div>
-                <div class="mt-2 San-Francisco">
-                  <h5 class="text-black ms-2">San Francisco</h5>
-                  <p class="text-secondary fw-normal ms-2">Mountain View, Fake st., CA</p>
-                </div>
-        
-        
-                <div class="d-flex San-Francisco">
-                  <i class="fa-solid fa-phone fs-1" style="padding-left: 100px; color: #ff5e15;"></i>
-                </div>
-                <div class="mt-2 San-Francisco">
-                  <h5 class="text-black  ms-2">000 209 392 312</h5>
-                  <p class="text-secondary fw-normal ms-2">Toll free</p>
-                </div>
-        
-        
-                <div class="d-flex">
-                  <i class="fa-solid fa-envelope fs-1" style="padding-left: 100px; color: #ff5e15;"></i>
-                </div>
-                <div class="mt-2 San-Francisco">
-                  <h5 class="text-black ms-2">info@gmail.com</h5>
-                  <p class="text-secondary fw-normal ms-2">Gournadi, 1230 Bariasl</p>
-                </div>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-inner">
+        <div class="topbar-contact">
+          <a class="topbar-item" href="tel:+64224548403">
+            <svg fill="none" height="14" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="14">
+              <path
+                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z">
+              </path>
+            </svg>
+            +64 22 454 8403
+          </a>
+          <a class="topbar-item" href="mailto:info@revoltgroup.co.nz">
+            <svg fill="none" height="14" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="14">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            info@revoltgroup.co.nz
+          </a>
+          <div class="topbar-item">
+            <svg fill="none" height="14" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="14">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            Mon–Fri: 7am–6pm | Sat–Sun: 8am–4pm
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a class="nav-logo" href="#home">
+          <!-- Full-colour primary logo (use on light backgrounds) -->
+          <img src="Image/Logo.webp" alt="Revolt Group – Electrical &amp; Ventilation Solutions" />
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#our-work">Our Work</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="tel:+64224548403">
+            <svg fill="none" height="15" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="15">
+              <path
+                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z">
+              </path>
+            </svg>
+            Call Now
+          </a>
+        </div>
+        <button aria-label="Open menu" class="hamburger" id="menuBtn"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-header">
+      <!-- White logo version (use on dark backgrounds) -->
+      <img src="Image/Logo-White.webp" alt="Revolt Group" />
+      <button class="mobile-close" id="menuClose">✕</button>
+    </div>
+    <a class="mob-call-bar" href="tel:+64224548403">
+      <span class="mob-call-label">Tap to call us now</span>
+      <span class="mob-call-number">+64 22 454 8403</span>
+      <span class="mob-call-btn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path
+            d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+        </svg>
+        Call Now
+      </span>
+    </a>
+    <ul class="mobile-nav">
+      <li><a href="#home" onclick="closeMobileMenu()">Home</a></li>
+      <li><a href="#about" onclick="closeMobileMenu()">About</a></li>
+      <li><a href="#services" onclick="closeMobileMenu()">Services</a></li>
+      <li><a href="#why-us" onclick="closeMobileMenu()">Why Us</a></li>
+      <li><a href="#our-work" onclick="closeMobileMenu()">Our Work</a></li>
+      <li><a href="#testimonials" onclick="closeMobileMenu()">Reviews</a></li>
+      <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+      <div class="hero-line"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-left">
+          <div class="hero-badge fade-up delay-1">
+            <div class="hero-badge-dot"></div>AUCKLAND'S TRUSTED ELECTRICAL EXPERTS
+          </div>
+          <h1 class="hero-title fade-up delay-2">Reliable <br /><span class="blue">Electrical </span><br /><span
+              class="outline">Services in Auckland</span></h1>
+          <p class="hero-desc fade-up delay-3">Revolt Group provides professional electrical services in Auckland for
+            residential and commercial properties. From electrical installations and repairs to ventilation systems and
+            heat pump solutions, our experienced team delivers reliable workmanship to keep your property safe,
+            comfortable and running efficiently.</p>
+          <div class="hero-actions fade-up delay-4">
+            <a class="btn btn-primary" href="tel:+64 22 454 8403">Get A Call</a>
+            <a class="btn btn-outline" href="https://wa.me/64224548403" target="_blank" rel="noopener noreferrer">
+              WhatsApp Now
+            </a>
+          </div>
+          <!-- <div class="hero-stats fade-up delay-5">
+            <div class="hero-stat">
+              <div class="hero-stat-num">5<span>+</span></div>
+              <div class="hero-stat-label">Years Experience</div>
+            </div>
+            <div class="hero-divider"></div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">1000<span>+</span></div>
+              <div class="hero-stat-label">Jobs Completed</div>
+            </div>
+          </div> -->
+
+
+          <!-- GOOGLE REVIEWS -->
+          <div class="hero-google-reviews fade-up delay-5">
+
+            <div class="google-review-logo">
+              G
+            </div>
+
+            <div class="google-review-text">
+              <span>FROM 360 REVIEWS</span>
+            </div>
+
+            <div class="google-review-stars" aria-label="5 out of 5 stars">
+              <span>★</span>
+              <span>★</span>
+              <span>★</span>
+              <span>★</span>
+              <span>★</span>
+            </div>
+
+          </div>
+          <!-- END GOOGLE REVIEWS -->
+
+        </div>
+        <!-- <div class="hero-right">
+        <div class="hero-card">
+          <div class="hero-card-icon"><svg fill="none" height="22" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="22"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></div>
+          <div class="hero-card-title">Electrical</div>
+          <div class="hero-card-desc">Full residential &amp; commercial electrical installs and upgrades.</div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon"><svg fill="none" height="22" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="22"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"></path><path d="M12 8v4l3 3"></path><path d="M9.5 9.5l5 5M9.5 14.5l5-5"></path></svg></div>
+          <div class="hero-card-title">Ventilation</div>
+          <div class="hero-card-desc">Extractor fans, ventilation systems, airflow solutions.</div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon"><svg fill="none" height="22" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="22"><rect height="14" rx="2" width="20" x="2" y="3"></rect><path d="M8 21h8M12 17v4"></path></svg></div>
+          <div class="hero-card-title">Heat Pumps</div>
+          <div class="hero-card-desc">Supply, install and maintain heat pump systems.</div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon"><svg fill="none" height="22" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="22"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path></svg></div>
+          <div class="hero-card-title">Maintenance</div>
+          <div class="hero-card-desc">Fault finding, testing, repairs and ongoing maintenance.</div>
+        </div> -->
+
+        <div class="contact-form">
+          <div class="form-title">Request a Free Quote</div>
+          <form id="contactForm" action="https://formspree.io/f/mqejjnob" method="POST">
+            <div class="form-row">
+              <div class="form-group"><label for="fname">First Name *</label><input id="fname" name="first_name"
+                  placeholder="John" required="" type="text" /></div>
+              <div class="form-group"><label for="lname">Last Name *</label><input id="lname" name="last_name"
+                  placeholder="Smith" required="" type="text" /></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone *</label>
+                <input id="phone" name="phone" placeholder="022 XXX XXXX" required="" type="tel" inputmode="numeric"
+                  autocomplete="tel"
+                  oninput="this.value=this.value.replace(/[^0-9 ]/g,'');if(this.value.replace(/ /g,'').length>10){this.value=this.value.replace(/ /g,'').slice(0,10).replace(/(\d{3})(\d{3})(\d{4})/,'$1 $2 $3');}" />
+                <span class="fld-msg" id="phone-msg"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" placeholder="john@email.com" type="email" autocomplete="email" />
+                <span class="fld-msg" id="email-msg"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Required *</label>
+              <select id="service" name="service" required="">
+                <option disabled="" selected="" value="">Select a service...</option>
+                <option>Electrical Installation</option>
+                <option>Ventilation System</option>
+                <option>Heat Pump Installation</option>
+                <option>Repairs &amp; Maintenance</option>
+                <option>Residential Work</option>
+                <option>Commercial Work</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" style="width:100%;justify-content:center;font-size:14px" type="submit">
+              <svg fill="none" height="16" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="16">
+                <line x1="22" x2="11" y1="2" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+              Send Enquiry
+            </button>
+            <p id="formError" role="alert" style="display:none;color:#b42318;font-size:13px;margin-top:12px;text-align:center">
+              We couldn't send your enquiry. Please try again or call us on +64 22 454 8403.
+            </p>
+            <p style="font-size:13px;color:var(--t);margin-top:14px;text-align:center">We'll get back to you within 1
+              business day.</p>
+          </form>
+          <div id="formSuccess" style="display:none;text-align:center;padding:40px 20px">
+            <svg fill="none" height="48" stroke="#FF6500" stroke-width="2" style="margin:0 auto 16px;display:block"
+              viewBox="0 0 24 24" width="48">
+              <path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+            <div
+              style="font-family:'Montserrat',sans-serif;font-size:22px;font-weight:800;color:var(--charcoal);text-transform:uppercase;margin-bottom:8px">
+              Message Sent!</div>
+            <p style="color:var(--t)">Thanks for reaching out. We'll be in touch very soon.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- SERVICES STRIP -->
+  <div class="services-strip">
+    <div class="container" style="padding:0">
+      <div class="strip-inner">
+        <div class="strip-item">
+          <div class="strip-item-icon"><svg fill="none" height="20" stroke="white" stroke-width="2" viewBox="0 0 24 24"
+              width="20">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg></div>
+          <div class="strip-item-text">Electrical</div>
+        </div>
+        <div class="strip-item">
+          <div class="strip-item-icon"><svg fill="none" height="20" stroke="white" stroke-width="2" viewBox="0 0 24 24"
+              width="20">
+              <path d="M3 12a9 9 0 1018 0 9 9 0 00-18 0"></path>
+              <path d="M12 8v4M8 12h8"></path>
+            </svg></div>
+          <div class="strip-item-text">Ventilation</div>
+        </div>
+        <div class="strip-item">
+          <div class="strip-item-icon"><svg fill="none" height="20" stroke="white" stroke-width="2" viewBox="0 0 24 24"
+              width="20">
+              <rect height="14" rx="2" width="20" x="2" y="3"></rect>
+              <path d="M8 21h8M12 17v4"></path>
+            </svg></div>
+          <div class="strip-item-text">Heat Pumps</div>
+        </div>
+        <div class="strip-item">
+          <div class="strip-item-icon"><svg fill="none" height="20" stroke="white" stroke-width="2" viewBox="0 0 24 24"
+              width="20">
+              <path
+                d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z">
+              </path>
+            </svg></div>
+          <div class="strip-item-text">Maintenance</div>
+        </div>
+        <div class="strip-item">
+          <div class="strip-item-icon"><svg fill="none" height="20" stroke="white" stroke-width="2" viewBox="0 0 24 24"
+              width="20">
+              <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"></path>
+            </svg></div>
+          <div class="strip-item-text">Residential</div>
+        </div>
+        <div class="strip-item">
+          <div class="strip-item-icon"><svg fill="none" height="20" stroke="white" stroke-width="2" viewBox="0 0 24 24"
+              width="20">
+              <rect height="14" rx="2" width="20" x="2" y="7"></rect>
+              <path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"></path>
+            </svg></div>
+          <div class="strip-item-text">Commercial</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="services-header">
+        <div>
+          <div class="tag">What We Do</div>
+          <h2 class="section-title">OUR <span>SERVICES</span></h2>
+        </div>
+        <p class="section-desc">From a single power point to a full commercial fitout — we do it all, and we do it
+          right.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-card-num">01</div>
+          <div class="service-card-icon"><svg fill="none" height="28" stroke="#FF6500" stroke-width="2"
+              viewBox="0 0 24 24" width="28">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg></div>
+          <div class="service-card-title">Electrical Installations</div>
+          <div class="service-card-desc">New builds, renovations, switchboard upgrades, power points, lighting circuits
+            and more. All work completed to NZ standards.</div>
+        </div>
+        <div class="service-card">
+          <div class="service-card-num">02</div>
+          <div class="service-card-icon"><svg fill="none" height="28" stroke="#FF6500" stroke-width="2"
+              viewBox="0 0 24 24" width="28">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path
+                d="M6.3 6.3l1.4 1.4M16.3 6.3l1.4 1.4M6.3 17.7l1.4-1.4M16.3 17.7l1.4-1.4M12 3v2M12 19v2M3 12h2M19 12h2">
+              </path>
+            </svg></div>
+          <div class="service-card-title">Ventilation Systems</div>
+          <div class="service-card-desc">Bathroom, kitchen and commercial extractor fan installation. Whole-home
+            ventilation and airflow system design and installation.</div>
+        </div>
+        <div class="service-card">
+          <div class="service-card-num">03</div>
+          <div class="service-card-icon"><svg fill="none" height="28" stroke="#FF6500" stroke-width="2"
+              viewBox="0 0 24 24" width="28">
+              <rect height="14" rx="2" width="20" x="2" y="3"></rect>
+              <path d="M8 21h8M12 17v4"></path>
+            </svg></div>
+          <div class="service-card-title">Heat Pump Installation</div>
+          <div class="service-card-desc">Supply and install of leading heat pump brands. We handle all electrical
+            connections, commissioning and post-installation support.</div>
+        </div>
+        <div class="service-card">
+          <div class="service-card-num">04</div>
+          <div class="service-card-icon"><svg fill="none" height="28" stroke="#FF6500" stroke-width="2"
+              viewBox="0 0 24 24" width="28">
+              <path
+                d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z">
+              </path>
+            </svg></div>
+          <div class="service-card-title">Repairs &amp; Maintenance</div>
+          <div class="service-card-desc">Fault finding, repairs, testing &amp; tagging. We keep your electrical systems
+            running safely, on schedule and within budget.</div>
+        </div>
+        <div class="service-card">
+          <div class="service-card-num">05</div>
+          <div class="service-card-icon"><svg fill="none" height="28" stroke="#FF6500" stroke-width="2"
+              viewBox="0 0 24 24" width="28">
+              <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg></div>
+          <div class="service-card-title">Residential</div>
+          <div class="service-card-desc">Homes, apartments, and rental properties. Whether it's a new build or a
+            renovation, we bring expertise and reliability to every home job.</div>
+        </div>
+        <div class="service-card">
+          <div class="service-card-num">06</div>
+          <div class="service-card-icon"><svg fill="none" height="28" stroke="#FF6500" stroke-width="2"
+              viewBox="0 0 24 24" width="28">
+              <rect height="14" rx="2" width="20" x="2" y="7"></rect>
+              <path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"></path>
+              <line x1="12" x2="12" y1="12" y2="16"></line>
+              <line x1="10" x2="14" y1="14" y2="14"></line>
+            </svg></div>
+          <div class="service-card-title">Commercial</div>
+          <div class="service-card-desc">Offices, warehouses, retail fitouts and industrial premises. Minimal
+            disruption, maximum quality — delivering reliable commercial electrical solutions.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="why-grid">
+        <div>
+          <div class="tag">Why Choose Us</div>
+          <h2 class="section-title">THE REVOLT <span>DIFFERENCE</span></h2>
+          <p class="section-desc" style="margin-bottom:40px">We're not just another electrical company. We're your
+            neighbours, and we treat every job like it's our own home.</p>
+          <div class="why-items">
+            <div class="why-item">
+              <div class="why-item-icon"><svg fill="none" height="24" stroke="#FF6500" stroke-width="2"
+                  viewBox="0 0 24 24" width="24">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg></div>
+              <div class="why-item-content">
+                <div class="why-item-title">Licensed &amp; Certified</div>
+                <div class="why-item-desc">All work is carried out by registered and licensed electrical practitioners,
+                  meeting all New Zealand regulatory requirements.</div>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-item-icon"><svg fill="none" height="24" stroke="#FF6500" stroke-width="2"
+                  viewBox="0 0 24 24" width="24">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg></div>
+              <div class="why-item-content">
+                <div class="why-item-title">On Time, Every Time</div>
+                <div class="why-item-desc">We respect your time. We show up when we say we will and complete jobs within
+                  the agreed timeframe.</div>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-item-icon"><svg fill="none" height="24" stroke="#FF6500" stroke-width="2"
+                  viewBox="0 0 24 24" width="24">
+                  <line x1="12" x2="12" y1="1" y2="23"></line>
+                  <path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"></path>
+                </svg></div>
+              <div class="why-item-content">
+                <div class="why-item-title">Upfront Pricing</div>
+                <div class="why-item-desc">No hidden fees, no surprises. We provide clear, honest quotes before work
+                  begins so you always know what you're paying for.</div>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-item-icon"><svg fill="none" height="24" stroke="#FF6500" stroke-width="2"
+                  viewBox="0 0 24 24" width="24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg></div>
+              <div class="why-item-content">
+                <div class="why-item-title">Master Electricians</div>
+                <div class="why-item-desc">High-quality workmanship with reliable and professional service. We take
+                  pride in our work and it shows in every job we complete.</div>
               </div>
             </div>
           </div>
-        </section>
-
-
-<!-- ==============================================================Nav-bar================================================================== -->
-
-
-    <section class="nav-bar-sticky" style="background-color: #ff5e15; height:80px;">
-      <nav class="navbar navbar-expand-lg">
-        <div class="container">
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-    
-    
-            <ul class="navbar-nav me-auto mb-2 mt-2 mb-lg-0">
-    
-              <li class="nav-item">
-                <a href="#" class="nav-link active text-black fw-bolder font-oswald fs-6 ms-5" aria-current="page">Home</a>
-              </li>
-    
-              <li class="nav-item">
-                <a href="#" class="nav-link fw-bolder font-oswald fs-6 text-white ms-5">ABOUT US</a>
-              </li>
-    
-              <li class="nav-item dropdown">
-                <a href="#" class="nav-link font-oswald fs-6 text-white ms-5 fw-bolder" role="button"
-                  data-bs-toggle="dropdown" aria-expanded="false">OUR PROJECT</a>
-              </li>
-    
-              <li class="nav-item">
-                <a href="#" class="nav-link font-oswald fs-6 text-white ms-5 fw-bolder">Testimonials</a>
-              </li>
-    
-              <li class="nav-item">
-                <a href="#" class="nav-link font-oswald fs-6 text-white ms-5 fw-bolder">Blog</a>
-              </li>
-    
-              <li class="nav-item">
-                <a href="#" class="nav-link font-oswald fs-6 text-white ms-5 fw-bolder">Contact</a>
-              </li>
-            </ul>
-          </div>
-          <button class="btn d-xxl-none d-xl-none mt-sm-3 pt-1 mt-3" type="button" data-bs-toggle="offcanvas"
-            data-bs-target="#offcanvasRight" aria-controls="offcanvasRight"><span
-              class="navbar-toggler-icon"></span></button>
         </div>
-      </nav>
-    </section>
-    
-    
-    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
-      <div class="offcanvas-header">
-        <img src="images/logo.png.webp" class="mt-5 pt-5 ms-5" alt="">
-        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        <div class="stats-panel">
+          <div class="stat-box">
+            <div class="stat-box-num">1000<span>+</span></div>
+            <div class="stat-box-label">Jobs Completed</div>
+            <div class="stat-box-divider"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-box-num">5<span>+</span></div>
+            <div class="stat-box-label">Years Experience</div>
+            <div class="stat-box-divider"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-box-num">100<span>%</span></div>
+            <div class="stat-box-label">Licensed</div>
+            <div class="stat-box-divider"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-box-num" style="font-size:32px;line-height:1.1;">AKL</div>
+            <div class="stat-box-label">Auckland Wide Coverage</div>
+            <div class="stat-box-divider"></div>
+          </div>
+        </div>
       </div>
-      <div class="offcanvas-body">
-        <ul class="navbar-nav me-auto mb-2 mt-2 mb-lg-0">
-    
-          <li class="nav-item">
-            <a href="#" class="nav-link active text-danger hover font-oswald fs-3 ms-5" aria-current="page"
-              href="#">Home</a>
-          </li>
-    
-          <li class="nav-item">
-            <a href="#" class="nav-link hover font-oswald fs-3 text-black ms-5 " href="#">ABOUT US</a>
-          </li>
-    
-          <li class="nav-item dropdown">
-            <a href="#" class="nav-link font-oswald fs-3 text-black ms-5 hover" href="#" role="button"
-              data-bs-toggle="dropdown" aria-expanded="false">OUR PROJECT</a>
-          </li>
-    
-          <li class="nav-item">
-            <a href="#" class="nav-link font-oswald fs-3 text-black ms-5 hover">Testimonials</a>
-          </li>
-    
-          <li class="nav-item">
-            <a href="#" class="nav-link font-oswald fs-3 text-black ms-5 hover">Blog</a>
-          </li>
-    
-          <li class="nav-item">
-            <a href="#" class="nav-link font-oswald fs-3 text-black ms-5 hover">Contact</a>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="process section">
+    <div class="container">
+      <div style="text-align:center;max-width:600px;margin:0 auto">
+        <div class="tag">The Process</div>
+        <h2 class="section-title">HOW IT <span>WORKS</span></h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="process-step-num">01</div>
+          <div class="process-step-title">Get in Touch</div>
+          <div class="process-step-desc">Call, text or fill out our contact form. Tell us what you need and when suits
+            you.</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step-num">02</div>
+          <div class="process-step-title">Free Quote</div>
+          <div class="process-step-desc">We'll assess the job and provide an upfront, no-obligation quote — no
+            surprises.</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step-num">03</div>
+          <div class="process-step-title">We Get to Work</div>
+          <div class="process-step-desc">Our team shows up on time and completes the job efficiently and to the highest
+            standard.</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step-num">04</div>
+          <div class="process-step-title">Job Done Right</div>
+          <div class="process-step-desc">We clean up, issue your Certificate of Compliance, and follow up to ensure
+            you're happy.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR WORK -->
+  <section class="work-section" id="our-work">
+    <div class="container">
+      <div style="text-align:center;max-width:640px;margin:0 auto">
+        <div class="tag">Real Work, Real Results</div>
+        <h2 class="section-title">OUR <span>WORK</span></h2>
+        <p class="section-desc" style="margin:0 auto;text-align:center">A selection of completed jobs across Auckland —
+          electrical installs, ventilation systems, heat pumps and more.</p>
+      </div>
+      <div class="work-slider-wrap">
+        <div class="work-track" id="workTrack">
+          <div class="work-tile" onclick="wlbOpen(1)"><img src="1.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(2)"><img src="2.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(3)"><img src="3.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(4)"><img src="4.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(5)"><img src="5.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(6)"><img src="6.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(7)"><img src="7.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(8)"><img src="8.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(9)"><img src="9.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(10)"><img src="10.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(11)"><img src="11.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(12)"><img src="12.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(13)"><img src="13.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(14)"><img src="14.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(15)"><img src="15.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(16)"><img src="16.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(17)"><img src="17.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(18)"><img src="18.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(19)"><img src="19.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(20)"><img src="20.jpeg" alt="" loading="lazy"></div>
+          <div class="work-tile" onclick="wlbOpen(21)"><img src="21.jpeg" alt="" loading="lazy"></div>
+        </div>
+        <button class="work-arrow work-arrow-prev" id="wPrev" aria-label="Previous"><svg width="18" height="18"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="15 18 9 12 15 6" />
+          </svg></button>
+        <button class="work-arrow work-arrow-next" id="wNext" aria-label="Next"><svg width="18" height="18"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="9 18 15 12 9 6" />
+          </svg></button>
+      </div>
+      <div class="work-dots" id="workDots"></div>
+    </div>
+  </section>
+
+  <div class="wlb" id="wlb">
+    <button class="wlb-close" onclick="wlbClose()">&#x2715;</button>
+    <img class="wlb-img" id="wlbImg" src="" alt="">
+    <div class="wlb-count" id="wlbCount">1 / 21</div>
+    <div class="wlb-nav">
+      <button class="wlb-btn" onclick="wlbPrev()">&#8592; Prev</button>
+      <button class="wlb-btn" onclick="wlbNext()">Next &#8594;</button>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div style="text-align:center;max-width:600px;margin:0 auto">
+        <div class="tag">Customer Reviews</div>
+        <h2 class="section-title">WHAT OUR <span>CLIENTS SAY</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-text">"Revolt Group did an incredible job on our full rewire. Professional, tidy and
+            explained everything clearly. Will absolutely use them again."</div>
+          <div class="testi-author">
+            <div class="testi-avatar">SJ</div>
+            <div>
+              <div class="testi-name">Sarah J.</div>
+              <div class="testi-location">Remuera, Auckland</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-text">"Installed three heat pumps for our office. Minimal downtime, fair pricing, excellent
+            communication. Exactly what you want from a trades company."</div>
+          <div class="testi-author">
+            <div class="testi-avatar">MT</div>
+            <div>
+              <div class="testi-name">Mike T.</div>
+              <div class="testi-location">Newmarket, Auckland</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-text">"Had an urgent electrical fault on a Friday night. They were here within the hour and
+            had it sorted quickly. Lifesavers!"</div>
+          <div class="testi-author">
+            <div class="testi-avatar">DP</div>
+            <div>
+              <div class="testi-name">David P.</div>
+              <div class="testi-location">Penrose, Auckland</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-text">"Had our bathroom and laundry extractor fans replaced and a new ventilation system
+            installed throughout the house. The team was efficient, left the place spotless, and the difference in air
+            quality has been noticeable from day one."</div>
+          <div class="testi-author">
+            <div class="testi-avatar">RL</div>
+            <div>
+              <div class="testi-name">Rachel L.</div>
+              <div class="testi-location">Mt Eden, Auckland</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-text">"Our switchboard was well overdue for an upgrade and Revolt Group handled the whole
+            job in a day. They explained everything clearly, kept us informed throughout, and the pricing was exactly as
+            quoted. Really pleased."</div>
+          <div class="testi-author">
+            <div class="testi-avatar">JK</div>
+            <div>
+              <div class="testi-name">James K.</div>
+              <div class="testi-location">Ponsonby, Auckland</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-text">"Power kept tripping and I had no idea why. Electrician arrived right on time, traced
+            the fault in minutes, and replaced the faulty breaker. Honest, efficient, and fairly priced. Highly
+            recommend!"</div>
+          <div class="testi-author">
+            <div class="testi-avatar">KP</div>
+            <div>
+              <div class="testi-name">Keyur P.</div>
+              <div class="testi-location">New Lynn, Auckland</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-img-main">
+            <img alt="Revolt Group" src="Info.jpeg"
+              style="width:100%;height:100%;object-fit:cover;object-position:center;display:block;position:absolute;top:0;left:0;" />
+          </div>
+        </div>
+        <div>
+          <div class="tag">About Revolt Group</div>
+          <h2 class="section-title">AUCKLAND'S TRUSTED <span>ELECTRICAL</span> TEAM</h2>
+          <p class="section-desc">Revolt Group Electrical &amp; Ventilation Ltd was founded with one goal: to provide
+            Auckland homeowners and businesses with honest, reliable and high-quality electrical and ventilation
+            solutions. We take pride in showing up on time, keeping you informed throughout the job, and leaving every
+            site clean and safe.</p>
+          <ul class="about-list">
+            <li>
+              <div class="about-check"><svg fill="none" height="12" stroke="#FF6500" stroke-width="3"
+                  viewBox="0 0 24 24" width="12">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg></div>
+              No job too big or too small
+            </li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Get a Free Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div style="margin-bottom:60px">
+        <div class="tag">Get in Touch</div>
+        <h2 class="section-title">CONTACT <span>US</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-item-icon"><svg fill="none" height="22" stroke="#FF6500" stroke-width="2"
+                viewBox="0 0 24 24" width="22">
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z">
+                </path>
+              </svg></div>
+            <div>
+              <div class="contact-item-label">Phone</div>
+              <div class="contact-item-value"><a href="tel:+64224548403">+64 22 454 8403</a></div>
+              <div class="contact-item-sub">Mon–Fri: 7:00am – 6:00pm</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><svg fill="none" height="22" stroke="#FF6500" stroke-width="2"
+                viewBox="0 0 24 24" width="22">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg></div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value"><a href="mailto:info@revoltgroup.co.nz">info@revoltgroup.co.nz</a></div>
+              <div class="contact-item-sub">We respond within 1 business day</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><svg fill="none" height="22" stroke="#FF6500" stroke-width="2"
+                viewBox="0 0 24 24" width="22">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg></div>
+            <div>
+              <div class="contact-item-label">Service Area</div>
+              <div class="contact-item-value">Auckland &amp; Surrounding Areas</div>
+              <div class="contact-item-sub">Based in 3/29 Tranmere Road, Sandringham</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><svg fill="none" height="22" stroke="#FF6500" stroke-width="2"
+                viewBox="0 0 24 24" width="22">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg></div>
+            <div>
+              <div class="contact-item-label">Hours</div>
+              <div class="contact-item-value">Mon–Fri: 7:00am – 6:00pm</div>
+              <div class="contact-item-sub">Sat–Sun: 8:00am – 4:00pm</div>
+            </div>
+          </div>
+
+        </div>
+        <div class="map-embed">
+          <iframe allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=3%2F29+Tranmere+Road+Sandringham+Auckland&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+        </div>
+        <!-- <div class="contact-form">
+        <div class="form-title">Request a Free Quote</div>
+        <form id="contactForm" action="https://formspree.io/f/mqejjnob" method="POST">
+          <div class="form-row">
+            <div class="form-group"><label for="fname">First Name *</label><input id="fname" name="first_name" placeholder="John" required="" type="text"/></div>
+            <div class="form-group"><label for="lname">Last Name *</label><input id="lname" name="last_name" placeholder="Smith" required="" type="text"/></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone *</label>
+              <input id="phone" name="phone" placeholder="022 XXX XXXX" required="" type="tel" inputmode="numeric" autocomplete="tel" oninput="this.value=this.value.replace(/[^0-9 ]/g,'');if(this.value.replace(/ /g,'').length>10){this.value=this.value.replace(/ /g,'').slice(0,10).replace(/(\d{3})(\d{3})(\d{4})/,'$1 $2 $3');}"/>
+              <span class="fld-msg" id="phone-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" placeholder="john@email.com" type="email" autocomplete="email"/>
+              <span class="fld-msg" id="email-msg"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="service">Service Required *</label>
+            <select id="service" name="service" required="">
+              <option disabled="" selected="" value="">Select a service...</option>
+              <option>Electrical Installation</option>
+              <option>Ventilation System</option>
+              <option>Heat Pump Installation</option>
+              <option>Repairs &amp; Maintenance</option>
+              <option>Residential Work</option>
+              <option>Commercial Work</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us About Your Job *</label>
+            <textarea id="message" name="message" placeholder="Describe your project — location, scope, timeline..." required=""></textarea>
+          </div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;font-size:14px" type="submit">
+            <svg fill="none" height="16" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="16"><line x1="22" x2="11" y1="2" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            Send Enquiry
+          </button>
+          <p style="font-size:13px;color:var(--t);margin-top:14px;text-align:center">We'll get back to you within 1 business day.</p>
+        </form>
+        <div id="formSuccess" style="display:none;text-align:center;padding:40px 20px">
+          <svg fill="none" height="48" stroke="#FF6500" stroke-width="2" style="margin:0 auto 16px;display:block" viewBox="0 0 24 24" width="48"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          <div style="font-family:'Montserrat',sans-serif;font-size:22px;font-weight:800;color:var(--charcoal);text-transform:uppercase;margin-bottom:8px">Message Sent!</div>
+          <p style="color:var(--t)">Thanks for reaching out. We'll be in touch very soon.</p>
+        </div>
+      </div> -->
+
+
+
+
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <!-- White logo version (use on dark backgrounds) -->
+          <img src="Image/Logo-White.webp" alt="Revolt Group – Electrical &amp; Ventilation Solutions" />
+          <p class="footer-desc">Auckland's trusted electricians. Committed to getting every job done right, on time and
+            on budget.</p>
+          <div class="footer-social">
+            <a class="social-link" href="https://www.facebook.com/share/1JT1GNJiCW/?mibextid=wwXIfr" title="Facebook">
+              <svg fill="currentColor" height="16" viewBox="0 0 24 24" width="16">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+              </svg>
+            </a>
+            <a class="social-link" href="https://wa.me/64224548403" title="WhatsApp">
+              <svg fill="currentColor" height="16" viewBox="0 0 24 24" width="16">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z">
+                </path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Services</div>
+          <ul class="footer-links">
+            <li><a href="#services">Electrical Installations</a></li>
+            <li><a href="#services">Ventilation Systems</a></li>
+            <li><a href="#services">Heat Pumps</a></li>
+            <li><a href="#services">Repairs &amp; Maintenance</a></li>
+            <li><a href="#services">Residential</a></li>
+            <li><a href="#services">Commercial</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-contact-list">
+            <li>
+              <svg fill="none" height="14" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="14">
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z">
+                </path>
+              </svg>
+              <a href="tel:+64224548403" onmouseout="this.style.color='#CFCFCF'"
+                onmouseover="this.style.color='#FF9800'" style="color:#CFCFCF;transition:color .2s">+64 22 454 8403</a>
+            </li>
+            <li>
+              <svg fill="none" height="14" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="14">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <a href="mailto:info@revoltgroup.co.nz" onmouseout="this.style.color='#CFCFCF'"
+                onmouseover="this.style.color='#FF9800'"
+                style="color:#CFCFCF;transition:color .2s">info@revoltgroup.co.nz</a>
+            </li>
+            <li>
+              <svg fill="none" height="14" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="14">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              Mon–Fri 7am–6pm | Sat–Sun 8am–4pm
+            </li>
+            <li>
+              <svg fill="none" height="14" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="14">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              3/29 Tranmere Road, Sandringham, Auckland
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2026 <span>Revolt Group Electrical &amp; Ventilation Ltd</span>. All rights reserved.
+        </div>
+        <div class="footer-copy" style="display:flex;gap:20px">
+          <a href="#" onclick="openModal('privacyModal');return false;" style="color:#CFCFCF;transition:color .18s"
+            onmouseover="this.style.color='#FF9800'" onmouseout="this.style.color='#CFCFCF'">Privacy Policy</a>
+          <a href="#" onclick="openModal('termsModal');return false;" style="color:#CFCFCF;transition:color .18s"
+            onmouseover="this.style.color='#FF9800'" onmouseout="this.style.color='#CFCFCF'">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRIVACY MODAL -->
+  <div class="moverlay" id="privacyModal">
+    <div class="mbox">
+      <div class="mhead">
+        <div class="mtitle">Privacy Policy</div><button class="mclose"
+          onclick="closeModal('privacyModal')">&#x2715;</button>
+      </div>
+      <div class="mbody">
+        <p class="mupdated"><strong>Privacy Policy for Revolt Group Electrical &amp; Ventilation Ltd</strong><br>Last
+          Updated: 26 May 2026</p>
+        <p>At Revolt Group Electrical &amp; Ventilation Ltd, we respect your privacy and are committed to protecting
+          your personal information in accordance with the New Zealand Privacy Act 2020.</p>
+        <h2>1. Information We Collect</h2>
+        <p>We may collect: Name, phone number, email address, property or service address, billing information, service
+          history, photos related to installations or repairs, and website usage information through cookies and
+          analytics tools.</p>
+        <h2>2. How We Use Your Information</h2>
+        <ul>
+          <li>Provide quotes and services</li>
+          <li>Schedule installations and maintenance</li>
+          <li>Communicate with customers</li>
+          <li>Send invoices and payment reminders</li>
+          <li>Improve our services and website</li>
+          <li>Meet legal and safety obligations</li>
+        </ul>
+        <h2>3. Sharing Your Information</h2>
+        <p>We do not sell or rent your personal information. We may share with equipment suppliers, contractors, payment
+          providers, and government authorities where legally required. All third parties are expected to keep your
+          information secure and confidential.</p>
+        <h2>4. Website Cookies &amp; Analytics</h2>
+        <p>Our website may use cookies and analytics tools to improve user experience and monitor performance. You can
+          disable cookies through your browser settings.</p>
+        <h2>5. Data Security</h2>
+        <p>We take reasonable steps to protect your personal information from unauthorized access, loss or theft, and
+          misuse or disclosure. However, no online system can be guaranteed completely secure.</p>
+        <h2>6. Access &amp; Correction</h2>
+        <p>You may request access to the personal information we hold about you and request corrections if necessary.
+          Contact us using the details below.</p>
+        <h2>7. Marketing Communications</h2>
+        <p>We may occasionally send promotional offers or service updates. You can opt out at any time by contacting us
+          or using the unsubscribe option.</p>
+        <h2>8. Third-Party Links</h2>
+        <p>Our website may contain links to third-party websites. We are not responsible for their privacy practices or
+          content.</p>
+        <h2>9. Retention of Information</h2>
+        <p>We retain customer information only for as long as necessary to provide services, meet legal obligations,
+          resolve disputes, and maintain business records.</p>
+        <h2>10. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Any updates will be published on this website.</p>
+        <h2>11. Contact Us</h2>
+        <p>Revolt Group Electrical &amp; Ventilation Ltd<br>Auckland, New Zealand<br>Email: <a
+            href="mailto:info@revoltgroup.co.nz">info@revoltgroup.co.nz</a><br>Phone: <a href="tel:+64224548403">+64 22
+            454 8403</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TERMS MODAL -->
+  <div class="moverlay" id="termsModal">
+    <div class="mbox">
+      <div class="mhead">
+        <div class="mtitle">Terms of Service</div><button class="mclose"
+          onclick="closeModal('termsModal')">&#x2715;</button>
+      </div>
+      <div class="mbody">
+        <p class="mupdated"><strong>Terms of Service for Revolt Group Electrical &amp; Ventilation Ltd</strong><br>Last
+          Updated: 26 May 2026</p>
+        <p>Welcome to the website of Revolt Group Electrical &amp; Ventilation Ltd. By accessing or using our website
+          and services, you agree to the following Terms of Service.</p>
+        <h2>1. Company Information</h2>
+        <p>Revolt Group Electrical &amp; Ventilation Ltd provides electrical, ventilation, heat pump, air conditioning,
+          and related services throughout New Zealand.</p>
+        <h2>2. Acceptance of Terms</h2>
+        <p>By using this website, requesting a quote, booking a service, or communicating with us, you agree to comply
+          with these Terms of Service and all applicable New Zealand laws and regulations. If you do not agree, please
+          do not use our website or services.</p>
+        <h2>3. Services</h2>
+        <p>We provide: Heat pump supply and installation, Ventilation system installation, Electrical services,
+          Maintenance and repair services, Commercial and residential installations, Inspection and consultation
+          services. All services are subject to availability and site inspection where required.</p>
+        <h2>4. Quotes &amp; Pricing</h2>
+        <ul>
+          <li>All quotations are valid for 30 days unless otherwise stated.</li>
+          <li>Prices may change if additional work, materials, or access requirements are discovered during
+            installation.</li>
+          <li>Any variation to quoted work will be discussed with the customer before proceeding.</li>
+        </ul>
+        <h2>5. Bookings &amp; Cancellations</h2>
+        <ul>
+          <li>Customers must provide accurate site and contact information.</li>
+          <li>We reserve the right to reschedule work due to weather conditions, safety concerns, supplier delays, or
+            unforeseen circumstances.</li>
+          <li>Cancellation fees may apply for last-minute cancellations or missed appointments.</li>
+        </ul>
+        <h2>6. Payments</h2>
+        <ul>
+          <li>Payment is due according to the invoice terms provided.</li>
+          <li>Late payments may incur additional fees or interest where permitted by law.</li>
+          <li>Ownership of supplied equipment remains with Revolt Group Electrical &amp; Ventilation Ltd until full
+            payment is received.</li>
+        </ul>
+        <h2>7. Warranties</h2>
+        <ul>
+          <li>Manufacturer warranties apply to equipment supplied.</li>
+          <li>Installation workmanship warranty applies according to New Zealand consumer laws and agreed contract
+            terms.</li>
+          <li>Warranty does not cover misuse, accidental damage, unauthorized modifications, or lack of maintenance.
           </li>
         </ul>
+        <h2>8. Customer Responsibilities</h2>
+        <ul>
+          <li>Provide safe and reasonable access to the property</li>
+          <li>Ensure pets and children are supervised during work</li>
+          <li>Obtain landlord or body corporate approval where required</li>
+          <li>Inform us of any known electrical or building issues before work begins</li>
+        </ul>
+        <h2>9. Limitation of Liability</h2>
+        <p>To the maximum extent permitted by New Zealand law: We are not liable for indirect, incidental, or
+          consequential damages. We are not responsible for delays caused by events outside our control. Our liability
+          is limited to the value of the services provided.</p>
+        <p>Nothing in these terms limits rights under the New Zealand Consumer Guarantees Act 1993.</p>
+        <h2>10. Website Use</h2>
+        <p>You agree not to misuse or attempt to interfere with the website, upload malicious software or harmful
+          content, or copy or reproduce website content without permission. All website content, logos, text, and images
+          remain the property of Revolt Group Electrical &amp; Ventilation Ltd unless otherwise stated.</p>
+        <h2>11. Privacy</h2>
+        <p>Any personal information collected through this website will be handled in accordance with our Privacy Policy
+          and applicable New Zealand privacy laws.</p>
+        <h2>12. Health &amp; Safety</h2>
+        <p>We reserve the right to stop or refuse work if unsafe conditions are identified on site.</p>
+        <h2>13. Governing Law</h2>
+        <p>These Terms of Service are governed by the laws of New Zealand.</p>
+        <h2>14. Changes to Terms</h2>
+        <p>We may update these Terms of Service at any time without prior notice. Updated terms will be posted on this
+          website.</p>
+        <h2>15. Contact Information</h2>
+        <p>Revolt Group Electrical &amp; Ventilation Ltd<br>Auckland, New Zealand<br>Email: <a
+            href="mailto:info@revoltgroup.co.nz">info@revoltgroup.co.nz</a><br>Phone: <a href="tel:+64224548403">+64 22
+            454 8403</a></p>
       </div>
     </div>
-<!-- =========================================================Nav Bar(Finished)=================================================================== -->
-
-
-
-<!-- =========================================================Baneer=================================================================== -->
-
-  <div id="carouselExampleCaptions" class="carousel slide">
-    <div class="carousel-indicators">
-      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
-        aria-current="true" aria-label="Slide 1"></button>
-      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    </div>
-    <div class="carousel-inner">
-      <div class="carousel-item active">
-        <img src="images/hero_1.jpg.webp" height="550px" class="d-block w-100 engineers-img" alt="...">
-        <div class="carousel-caption d-none d-md-block">
-          <h1>We Are <b>Leanding</b> Industry Of Engineers</h1>
-        </div>
-      </div>
-      <div class="carousel-item">
-        <img src="images/hero_1.jpg.webp" height="550px" class="d-block w-100 engineers-img" alt="...">
-        <div class="carousel-caption d-none d-md-block">
-          <p class="fw-normal fs-1 fw-normal">Experts and High Quality Works</p>
-        </div>
-      </div>
-    </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev"> <i
-        class="fa-solid fa-arrow-left"></i>
-      <span class="" aria-hidden="true"></span>
-      <span class="visually-hidden">Previous</span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next"><i
-        class="fa-solid fa-arrow-right"></i>
-      <span class="" aria-hidden="true"></span>
-      <span class="visually-hidden">Next</span>
-    </button>
   </div>
-<!-- ==========================================================Banner(Finished)=================================================================== -->
 
-<!-- ==========================================================What We Do========================================================================= -->
+  <script>
+    window.addEventListener('scroll', () => { document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 40); });
+    document.getElementById('menuBtn').addEventListener('click', () => { document.getElementById('mobileMenu').classList.add('open'); document.body.style.overflow = 'hidden'; });
+    document.getElementById('menuClose').addEventListener('click', closeMobileMenu);
+    function closeMobileMenu() { document.getElementById('mobileMenu').classList.remove('open'); document.body.style.overflow = ''; }
 
-      <div class="container-fluid">
-        <div class="row">
-          <div class="">
-            <p class="text-center mt-5 pt-5 text-danger font-oswald fs-4 fw-normal">WHAT WE DO</p>
-            <p class="text-center fs-2 text-black font-oswald fw-normal">We Are <b>Leading Industry</b> of <br> Engineering.
-              We Love What We Do</p>
-          </div>
-        </div>
-      
-        <div class="row d-flex justify-content-center">
-          <div class="col-xxl-3 border border-1 mt-5 pb-4" style="min-height: 250px; max-width: 280px;">
-            <p class="service-1-icon"></p>
-            <p class="text-end mt-3 fs-5 text-light-emphasis font-oswald">01</p>
-            <img src="images/782899.png" class="ms-4 background-icon" height="64px " alt="">
-            <p class="font-oswald text-black fs-4 ms-4 mt-3">Professional Team</p>
-            <span class="font-Mulish d-block ms-4 text-light-emphasis" style="max-width:230px;">Gravida sodales condimentum
-              pellen tesq accumsan orci quam sagittis sapie</span>
-          </div>
-      
-          <div class="col-xxl-3 border border-1 mt-5" style="min-height: 250px; max-width: 280px;">
-            <p class="service-1-icon"></p>
-            <p class="text-end mt-3 fs-5 text-light-emphasis font-oswald">02</p>
-            <img src="images/2015099.png" class="ms-4" height="64px " alt="">
-            <p class="font-oswald text-black fs-4 ms-4 mt-3">Great Ideas</p>
-            <span class="font-Mulish d-block ms-4 text-light-emphasis" style="max-width:230px;">Gravida sodales condimentum
-              pellen tesq accumsan orci quam sagittis sapie</span>
-          </div>
-      
-          <div class="col-xxl-3 border border-1 mt-5" style="min-height: 250px; max-width: 280px;">
-            <p class="service-1-icon"></p>
-            <p class="text-end mt-3 fs-5 text-light-emphasis font-oswald">03</p>
-            <img src="images/4016628.png" class="ms-4" height="64px " alt="">
-            <p class="font-oswald text-black fs-4 ms-4 mt-3">Quality Building</p>
-            <span class="font-Mulish d-block ms-4 text-light-emphasis" style="max-width:230px;">Gravida sodales condimentum
-              pellen tesq accumsan orci quam sagittis sapie</span>
-          </div>
-      
-          <div class="col-xxl-3 border border-1 mt-5" style="min-height: 250px; max-width: 280px;">
-            <p class="service-1-icon"></p>
-            <p class="text-end mt-3 fs-5 text-light-emphasis font-oswald">04</p>
-            <img src="images/2593258.png" class="ms-4" height="64px " alt="">
-            <p class="font-oswald text-black fs-4 ms-4 mt-3">Quality Works</p>
-            <span class="font-Mulish d-block ms-4 text-light-emphasis" style="max-width:230px;">Gravida sodales condimentum
-              pellen tesq accumsan orci quam sagittis sapie</span>
-          </div>
-      
-        </div>
-      </div>
-<!-- =========================================================What We Do(End)=========================================================================== -->
-        <section class="background-color">
-        <div class="container">
-          <div class="row">
-            <div class=" col-12 col-xxl-6 float-start Engineers-works">
-              <img src="images/about_1.jpg.webp" class="img-fluid Engineers-works" style="margin-top: -50px;" alt="">
-            </div>
-          
+    function handleSubmit(e) {
+      e.preventDefault();
+      var ok = true;
+      function setField(inputId, msgId, valid, msg) {
+        var el = document.getElementById(inputId);
+        var ms = document.getElementById(msgId);
+        if (!el) return;
+        el.classList.toggle('fld-invalid', !valid);
+        el.classList.toggle('fld-valid', valid);
+        if (ms) { ms.textContent = msg; ms.className = 'fld-msg ' + (valid ? 'show-ok' : 'show-err'); }
+        if (!valid) ok = false;
+      }
+      var ph = document.getElementById('phone');
+      if (ph) ph.value = ph.value.replace(/[^0-9 ]/g, '');
+      var phDigits = (ph ? ph.value.replace(/ /g, '') : '');
+      if (!phDigits || phDigits.length < 7) {
+        setField('phone', 'phone-msg', false, '⚠ Please enter a valid phone number (minimum 7 digits)');
+      } else if (phDigits.length > 10) {
+        setField('phone', 'phone-msg', false, '⚠ Maximum 10 digits allowed');
+      } else {
+        setField('phone', 'phone-msg', true, '✓ Looks good');
+      }
+      var em = document.getElementById('email');
+      var emVal = em ? em.value.trim() : '';
+      var emRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+      if (emVal === '') {
+        if (em) { em.classList.remove('fld-invalid', 'fld-valid'); }
+        var ms2 = document.getElementById('email-msg');
+        if (ms2) ms2.className = 'fld-msg';
+      } else if (!emRe.test(emVal)) {
+        setField('email', 'email-msg', false, '⚠ Enter a valid email, e.g. name@example.com');
+      } else {
+        setField('email', 'email-msg', true, '✓ Valid email');
+      }
+      if (ok) {
+        var form = document.getElementById('contactForm');
+        var submitButton = form.querySelector('button[type="submit"]');
+        var formError = document.getElementById('formError');
+        if (formError) formError.style.display = 'none';
+        if (form.action && form.action.indexOf('formspree') !== -1) {
+          submitButton.disabled = true;
+          submitButton.setAttribute('aria-busy', 'true');
+          fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+            .then(function (response) {
+              if (!response.ok) throw new Error('Enquiry submission failed.');
+              window.location.assign('thank-you.html');
+            })
+            .catch(function () {
+              if (formError) formError.style.display = 'block';
+              submitButton.disabled = false;
+              submitButton.removeAttribute('aria-busy');
+            });
+        } else {
+          window.location.assign('thank-you.html');
+        }
+      } else {
+        var firstBad = document.querySelector('.fld-invalid');
+        if (firstBad) firstBad.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+    document.getElementById('contactForm').addEventListener('submit', handleSubmit);
 
-              <div class="col-12 col-xxl-6">
-                <p class="font-oswald fs-5 mt-5 pt-5" style="color:#ff5e15;">WHY CHOOSE US</p>
-                <p class="font-oswald fs-3 text-white" style="max-width:350px;">More than 50 year experience in industry</p>
-                <span class="font-Mulish w-75 d-block" style="color: #808080; font-size: 18px; font-weight: 200;">Reprehenderit, odio laboriosam? Blanditiis quae ullam quasi illum minima nostrum perspiciatis error consequatur sit nulla.</span>
-                <!-- </div> -->
+    // OUR WORK SLIDER
+    (function () {
+      const track = document.getElementById('workTrack');
+      const dots = document.getElementById('workDots');
+      const prev = document.getElementById('wPrev');
+      const next = document.getElementById('wNext');
+      if (!track) return;
+      const TOTAL = 21, GAP = 16;
+      let cur = 0;
+      function vis() { return window.innerWidth <= 520 ? 1 : window.innerWidth <= 900 ? 2 : 4; }
+      function maxIdx() { return Math.max(0, TOTAL - vis()); }
+      function tileW() { const v = vis(); return (track.parentElement.offsetWidth - GAP * (v - 1)) / v + GAP; }
+      function buildDots() {
+        dots.innerHTML = '';
+        const pages = Math.ceil(TOTAL / vis());
+        for (let i = 0; i < pages; i++) {
+          const d = document.createElement('button');
+          d.className = 'work-dot' + (i === 0 ? ' on' : '');
+          d.addEventListener('click', () => goTo(i === pages - 1 ? maxIdx() : i * vis()));
+          dots.appendChild(d);
+        }
+      }
+      function updateDots() {
+        const v = vis();
+        const dotList = dots.querySelectorAll('.work-dot');
+        const lastDot = dotList.length - 1;
+        dotList.forEach((d, i) => {
+          const active = (i === lastDot) ? cur >= maxIdx() : Math.floor(cur / v) === i;
+          d.classList.toggle('on', active);
+        });
+      }
+      function goTo(idx) { cur = Math.max(0, Math.min(idx, maxIdx())); track.style.transform = 'translateX(-' + (cur * tileW()) + 'px)'; updateDots(); }
+      prev.addEventListener('click', () => goTo(cur <= 0 ? maxIdx() : cur - 1));
+      next.addEventListener('click', () => goTo(cur >= maxIdx() ? 0 : cur + 1));
+      let tx = 0;
+      track.addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
+      track.addEventListener('touchend', e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) goTo(d < 0 ? (cur >= maxIdx() ? 0 : cur + 1) : (cur <= 0 ? maxIdx() : cur - 1)); });
+      window.addEventListener('resize', () => { buildDots(); goTo(0); });
+      buildDots();
+    })();
 
-                <div class="row">
-                <div class="col-2 mt-5">
-                    <img src="images/offshore-platform.png" class="Expert-in-Builings-img" height="70px" alt="">
-                  </div>
-                    <div class="col-6 mt-4">
-                      <p class="text-white fs-5 font-oswald">Expert in Builings</p>
-                      <p class="text-white fs-6 font-Mulish">Lorem ipsum dolor sit amet.</p>
-                    </div>
-                </div>
+    // LIGHTBOX
+    const WLB_TOTAL = 21; let wlbCur = 1;
+    function wlbOpen(n) { wlbCur = n; wlbUpdate(); document.getElementById('wlb').classList.add('open'); document.body.style.overflow = 'hidden'; }
+    function wlbClose() { document.getElementById('wlb').classList.remove('open'); document.body.style.overflow = ''; }
+    function wlbUpdate() { document.getElementById('wlbImg').src = wlbCur + '.jpeg'; document.getElementById('wlbCount').textContent = wlbCur + ' / ' + WLB_TOTAL; }
+    function wlbNext() { wlbCur = wlbCur >= WLB_TOTAL ? 1 : wlbCur + 1; wlbUpdate(); }
+    function wlbPrev() { wlbCur = wlbCur <= 1 ? WLB_TOTAL : wlbCur - 1; wlbUpdate(); }
+    document.getElementById('wlb').addEventListener('click', function (e) { if (e.target === this) wlbClose(); });
 
-                <div class="row">
-                  <div class="col-2 mt-5">
-                      <img src="images/compass.png" class="Expert-in-Builings-img" height="70px" alt="">
-                    </div>
-                      <div class="col-6 mt-4">
-                        <p class="text-white fs-5 font-oswald">Modern Design</p>
-                        <p class="text-white fs-6 font-Mulish">Lorem ipsum dolor sit amet.</p>
-                      </div>
-                  </div>
-
-                  <div class="row">
-                    <div class="col-2 mt-5 mb-5">
-                        <img src="images/blueprint.png" class="Expert-in-Builings-img" height="70px" alt="">
-                      </div>
-                        <div class="col-6 mt-4">
-                          <p class="text-white fs-5 font-oswald">Leading In Floor Planning</p>
-                          <p class="text-white fs-6 font-Mulish">Lorem ipsum dolor sit amet.</p>
-                        </div>
-                    </div>
-
-
-
-          </div>
-        </div>
-      </section>
-<!-- =========================================================What We Do(End)============================================================================================ -->
-
-              <div class="container-fluid">
-                <div class="row">
-                  <div class="col-6 float-start">
-                    <img src="images/img_transparent.png.webp" class="img-fluid" height="668px" width="382px" style="margin-left: 190px;" alt="">
-                  </div>
-              
-                  <div class="col-6 col-sm-12 mt-sm-1 mt-xxl-5 mt-1"style="background-color: black; min-height:576px; width: 634px; margin-top: 90px;">
-                    <p class="mt-5 pt-5 ms-5 ps-5 font-oswald fs-5 fw-normal" style="color: #ff5e15;">GET A QUOTE</p>
-                    <p class="ms-5 ps-5 font-oswald fs-2 fw-normal text-white">Request A <b>Quote</b></p>
-              
-              
-                    <div class="row d-xxl-flex d-block ">
-                      <div class="col mt-5">
-                        <input type="text" class="form-control text-white bg-black" placeholder="Your name" aria-label="First name">
-                      </div>
-                      <div class="col mt-5">
-                        <input type="tel" class="form-control text-white bg-black" placeholder="Phone number" aria-label="fa-phone">
-                      </div>
-                    </div>
-              
-                    <div class="row d-xxl-flex d-block ">
-                      <div class="col mt-5">
-                        <input type="email" class="form-control text-white bg-black" placeholder="Your email" aria-label="email">
-                      </div>
-                      <div class="col mt-5">
-                        <input type="text" class="form-control text-white bg-black" placeholder="Subject" aria-label="Subject">
-                      </div>
-                    </div>
-              
-                    <div class="row d-block d-xxl-flex">
-                      <div class="col-6 mb-3 mt-5">
-                        <textarea class="form-control bg-black " id="exampleFormControlTextarea1" rows="3"
-                          placeholder="Message"></textarea>
-                      </div>
-                      <div class="col-6 mb-3 mt-3 text-center ">
-                        <button type="button" class="btn send-message  w-75 text-white" data-bs-toggle="button"
-                          style="background-color:#ff5e15; margin-top: 80px; border: none; border-radius: 1px;"
-                          aria-pressed="true">SEND MESSAGE</button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-<!-- ======================================================================Get a Quote(End)=================================================================================== -->
-            
-<section class="background-color" style="margin-top: 50px !important;">
-              <div class="container">
-                <div class="row">
-                  <div class="col our-project">
-                    <p class="text-white fs-5 mt-5 pt-5 font-oswald ms-5">OUR PROJECTS</p>
-                    <span class="text-white fs-1 fw-normal font-oswald ms-5">Explore Our <b>Recent Projects</b></span>
-                  </div>
-
-
-                  <div class="swiper mySwiper">
-                    <div class="swiper-wrapper">
-                      <div class="swiper-slide">
-                        <div class="Building-Refinery-img">
-                          <img src="images/works_1.jpg.webp" height="350px" width="250px" alt="">
-                        </div>
-                        <div class="carousel-caption-1 Factory-heading">
-                          <h5 class="text-white ms-4">FACTORY</h5>
-                          <p class="text-white ms-4">Building Refinery</p>
-                        </div>
-                      </div>
-                      <div class="swiper-slide">
-                        <div class="Building-Refinery-img">
-                        <img src="images/works_2.jpg.webp" height="350px" width="250px" alt="">
-                      </div>
-                        <div class="carousel-caption-1 Factory-heading">
-                          <h5 class="text-white ms-4">FACTORY</h5>
-                          <p class="text-white ms-4">Building Refinery</p>
-                        </div>
-                      </div>
-                      <div class="swiper-slide">
-                        <div class="Building-Refinery-img">
-                          <img src="images/works_3.jpg.webp" height="350px" width="250px" alt="">
-                        </div>
-                        <div class="carousel-caption-1 Factory-heading">
-                          <h5 class="text-white ms-4">FACTORY</h5>
-                          <p class="text-white ms-4">Building Refinery</p>
-                        </div>
-                      </div>
-                      <div class="swiper-slide">
-                        <div class="Building-Refinery-img">
-                          <img src="images/works_4.jpg.webp" height="350px" width="250px" alt="">
-                        </div>
-                        <div class="carousel-caption-1 Factory-heading">
-                          <h5 class="text-white ms-4">FACTORY</h5>
-                          <p class="text-white ms-4">Building Refinery</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-pagination"></div>
-                  </div>
-                 
-
-                </div>
-              </div>
-            </section>
-<!-- ======================================================================Our Project(End)=================================================================================== -->
-
-
-            <div class="container">
-              <div class="row">
-                <div class="col mt-5 pt-5 ">
-                  <p class="text-center font-oswald fs-4 fw-normal" style="color: #ff5e15;">TESTIMONIAL</p>
-                  <span class="text-black fw-normal text-center d-block fs-2 font-oswald">What People Says</span>
-                </div>
-              </div>
-
-
-
-              <div class="row mt-5 pt-5">
-                <div class="col-xxl-6 col-12  col-sm-12 TESTIMONIAL">
-                  <img src="images/person_3_sq.jpg" class="rounded-pill ms-xxl-5 ms-sm-1 " height="100px" width="100px" alt="">
-                  <p class="text-black  fs-5 ms-xxl-5 fa-xxl-5 mt-3 w-sm-75" style="width:550px; font-weight: 500;">“Lorem ipsum dolor sit, amet consectetur adipisicing elit. Provident deleniti iusto molestias, dolore vel fugiat ab placeat ea?”</p>
-                  <span class="ms-5" style="color: #ff5e15;">MATT KEYGEN</span>
-                </div>
-
-                <div class="col-xxl-6 col-12  col-sm-12 TESTIMONIAL">
-                  <img src="images/person_4_sq.jpg.webp" class="rounded-pill ms-xxl-5 ms-sm-1" height="100px" width="100px" alt="">
-                  <p class="text-black  fs-5 ms-xxl-5 fa-xxl-5 mt-3 w-sm-75" style="width:550px; font-weight: 500;">“Lorem ipsum dolor sit, amet consectetur adipisicing elit. Provident deleniti iusto molestias, dolore vel fugiat ab placeat ea?”</p>
-                  <span class="ms-5" style="color: #ff5e15;">MATT KEYGEN</span>
-                  
-                </div>
-              </div>
-            </div>
-            
-<!-- =====================================================================TESTIMONIAL(End)================================================================================) -->
-            <section class="bg-light" style="margin-top: 150px; ">
-            <div class="container">
-              <div class="row ">
-                <div class="col-12 ">
-                  <p class="font-oswald ms-4 mt-5 pt-5 fs-4" style="color:#ff5e15; font-weight: 400 !important;">BLOG</p>
-                  <p class="text-black fs-2 ms-4" style="font-weight: 400 !important;">News & Updates</p>
-                </div>
-              </div>
-
-              
-              <div class="row mt-5">
-              <div class="col-xxl-4 col-lg-6">
-                <div class="blog-image ms-5">
-                  <img src="images/hero_1.jpg.webp"  alt="">
-                  </div>
-                  <div>
-                  <p class="fs-4  mt-4 font-oswald ps-5" style="width:400px;">Top Companies That Are Best In Industrial Business</p>
-                  <p class="text-secondary ps-5">Posted by <span class="highlight-color">Admin</span> In <span class="highlight-color">News</span></p>
-                </div>
-              </div>
-
-              
-                <div class="col-xxl-4 col-lg-6">
-                  <div class="blog-image ms-5">
-                  <img src="images/hero_1.jpg.webp"  alt="">
-                  </div>
-                  <div>
-                  <p class="fs-4  mt-4 font-oswald ps-5" style="width:400px;">Top Companies That Are Best In Industrial Business</p>
-                  <p class="text-secondary ps-5">Posted by <span class="highlight-color">Admin</span> In <span class="highlight-color">News</span></p>
-                </div>
-                </div>
-              
-
-              
-                <div class="col-xxl-4 col-lg-6">
-                  <div class="blog-image ms-5">
-                  <img src="images/hero_1.jpg.webp"  alt="">
-                  </div>
-                  <div>
-                  <p class="fs-4  mt-4 font-oswald ps-5" style="width:400px;">Top Companies That Are Best In Industrial Business</p>
-                  <p class="text-secondary ps-5">Posted by <span class="highlight-color">Admin</span> In <span class="highlight-color">News</span></p>
-                </div>
-                </div>
-
-              </div>
-            </div>
-          </section>
-
-<!-- =====================================================================Blog(End)===================================================================================== -->
-
-          <section class="" style="background-color: #ff5e15; min-height: 214px; margin-top: 120px;">
-            <div class="container">
-              <div class="row">
-                <div class="col-xxl-6">
-                  <p class="mt-5 font-oswald text-white fs-4 fw-normal ms-5">SUBSCRIBE TO NEWSLETTER</p>
-                  <span class="d-block ms-5 text-white" style="font-size: 18px; max-width: 550px; font-weight: 100;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, reprehenderit!</span>
-                </div>
-
-
-
-                <div class="col-xxl-6">
-                  <div class="input-group" style="margin-top: 100px;">
-                      <input type="text" aria-label="First name" class="form-control text-black bg-transparent border border-white" style="height:50px;">
-                      <button class="btn bg-black text-white font-oswald">SUBSCRIBE</button>
-                  </div>
-                </div>
-
-              </div>
-            </div>
-          </section>
-
-<!-- =====================================================================SUBSCRIBE TO NEWSLETTER(End)===================================================================================== -->
-          <section class="background-color-footer bg-black" style="min-height:550px;">
-          <div class="container">
-            <div class="row Footer">
-              <div class="col-xxl-3">
-                <img src="images/logo2.png.webp" class="ms-5" style="margin-top: 80px;" height="38px" alt="">
-                <p class="text-white mt-3 ms-5" style="width:250px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae nemo minima qui dolor, iusto iure.</p>
-                <span class="learn-more"><a class="text-white ms-5" href="#">Learn More</a></span>
-              </div>
-
-
-
-              <div class="col-xxl-3">
-                <div class="footer-heading">
-                  <span class="fs-5 text-white font-oswald">Our Company</span>
-                  <div>
-                    <div class="text-white footer-nav pt-4">About</div>
-                    <div class="text-white footer-nav pt-3">News</div>
-                    <div class="text-white footer-nav pt-3">Services</div>
-                    <div class="text-white footer-nav pt-3">Our Team</div>
-                    <div class="text-white footer-nav pt-3">Careers</div>
-                    <div class="text-white footer-nav pt-3">Projects</div>
-                  </div>
-                </div>
-              </div>  
-
-
-              <div class="col-xxl-3">
-                <div class="footer-heading">
-                  <span class="fs-5 text-white font-oswald">Our Services</span>
-                  <div>
-                    <div class="text-white footer-nav pt-4">Industrial</div>
-                    <div class="text-white footer-nav pt-3">Construction</div>
-                    <div class="text-white footer-nav pt-3">Remodeling</div>
-                  </div>
-                </div>
-              </div>  
-
-
-              <div class="col-xxl-3">
-                <div class="footer-heading">
-                  <span class="fs-5 text-white font-oswald">Contact</span>
-                  <div>
-                    <div class="text-white footer-nav pt-4">Help Center</div>
-                    <div class="text-white footer-nav pt-3">Support Community</div>
-                    <div class="text-white footer-nav pt-3">Press</div>
-                    <div class="text-white footer-nav pt-3">FAQ</div>
-                    <div class="text-white footer-nav pt-3">Our Partners</div>
-                  </div>
-                </div>
-              </div>  
-
-                <p class="text-white text-center mt-5 pt-5 fs-6">Copyright © 2023 All rights reserved | This template is made with <i class="fa-solid fa-heart fs-6" style="color: #ff5e15;"></i> by  <a class="text-decoration-none coloelib-footer text-white">Colorlib</a></p>
-
-
-            </div>
-          </div>
-        </section>
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- =====================================================================Footer(End)===================================================================================== -->
-<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
-<script>
-
-var swiper = new Swiper(".mySwiper", {
-      slidesPerView: 3,
-      spaceBetween: 30,
-      freeMode: true,
-      pagination: {
-        el: ".swiper-pagination",
-        clickable: true,
-      },
+    // MODALS
+    function openModal(id) { document.getElementById(id).classList.add('open'); document.body.style.overflow = 'hidden'; }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); document.body.style.overflow = ''; }
+    document.querySelectorAll('.moverlay').forEach(function (el) { el.addEventListener('click', function (e) { if (e.target === this) closeModal(this.id); }); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        if (document.getElementById('wlb').classList.contains('open')) wlbClose();
+        document.querySelectorAll('.moverlay.open').forEach(function (el) { closeModal(el.id); });
+      }
+      if (document.getElementById('wlb').classList.contains('open')) {
+        if (e.key === 'ArrowRight') wlbNext();
+        if (e.key === 'ArrowLeft') wlbPrev();
+      }
     });
 
+    /* REAL-TIME FIELD FEEDBACK */
+    (function () {
+      var ph = document.getElementById('phone');
+      if (ph) {
+        ph.addEventListener('input', function () {
+          this.value = this.value.replace(/[^0-9 ]/g, '');
+          var digits = this.value.replace(/ /g, '');
+          if (digits.length > 10) {
+            digits = digits.slice(0, 10);
+            this.value = digits.replace(/(\d{3})(\d{3})(\d{4})/, '$1 $2 $3');
+          }
+          var ms = document.getElementById('phone-msg');
+          if (digits.length >= 7 && digits.length <= 10) {
+            this.classList.remove('fld-invalid'); this.classList.add('fld-valid');
+            if (ms) { ms.textContent = '✓ Looks good'; ms.className = 'fld-msg show-ok'; }
+          } else if (digits.length === 0) {
+            this.classList.remove('fld-valid', 'fld-invalid');
+            if (ms) ms.className = 'fld-msg';
+          }
+        });
+        ph.addEventListener('blur', function () {
+          var digits = this.value.replace(/ /g, '');
+          var ms = document.getElementById('phone-msg');
+          if (this.value.length > 0 && (digits.length < 7 || digits.length > 10)) {
+            this.classList.add('fld-invalid'); this.classList.remove('fld-valid');
+            var msg = digits.length > 10 ? '⚠ Maximum 10 digits allowed' : '⚠ Please enter a valid phone number';
+            if (ms) { ms.textContent = msg; ms.className = 'fld-msg show-err'; }
+          }
+        });
+      }
+      var em = document.getElementById('email');
+      if (em) {
+        var re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+        function chkEmail() {
+          var v = em.value.trim();
+          var ms = document.getElementById('email-msg');
+          if (!v) {
+            em.classList.remove('fld-invalid', 'fld-valid');
+            if (ms) ms.className = 'fld-msg';
+          } else if (re.test(v)) {
+            em.classList.remove('fld-invalid'); em.classList.add('fld-valid');
+            if (ms) { ms.textContent = '✓ Valid email'; ms.className = 'fld-msg show-ok'; }
+          } else {
+            em.classList.remove('fld-valid'); em.classList.add('fld-invalid');
+            if (ms) { ms.textContent = '⚠ Enter a valid email, e.g. name@example.com'; ms.className = 'fld-msg show-err'; }
+          }
+        }
+        em.addEventListener('input', chkEmail);
+        em.addEventListener('blur', chkEmail);
+      }
+    })();
+  </script>
 
-     $(document).ready(function() {
-			// grab the initial top offset of the navigation 
-		   	var stickyNavTop = $('.nav-bar-sticky').offset().top;
-		   	
-		   	// our function that decides weather the navigation bar should have "fixed" css position or not.
-		   	var stickyNav = function(){
-			    var scrollTop = $(window).scrollTop(); // our current vertical position from the top
-			         
-			    // if we've scrolled more than the navigation, change its position to fixed to stick to top,
-			    // otherwise change it back to relative
-			    if (scrollTop > stickyNavTop) { 
-			        $('.nav-bar-sticky').addClass('sticky');
-			    } else {
-			        $('.nav-bar-sticky').removeClass('sticky'); 
-			    }
-			};
-
-			stickyNav();
-			// and run it again every time you scroll
-			$(window).scroll(function() {
-				stickyNav();
-			});
-		});
-
-
-</script>
 
 </body>
+
 </html>
