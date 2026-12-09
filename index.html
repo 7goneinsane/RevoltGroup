@@ -3249,10 +3249,7 @@
         .then(function (r) { return r.json(); })
         .then(function (data) {
           if (!data.success) throw new Error(data.message || 'Submission failed');
-          form.style.display = 'none';
-          document.querySelector('.form-title').style.display = 'none';
-          document.getElementById('formSuccess').style.display = 'block';
-          if (typeof gtag === 'function') gtag('event', 'generate_lead', { event_category: 'form', event_label: 'quote_request' });
+          window.location.href = '/thank-you';
         })
         .catch(function (err) {
           console.error('Enquiry form failed:', err && err.message ? err.message : err);
