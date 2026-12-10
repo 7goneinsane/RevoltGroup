@@ -568,6 +568,13 @@
       margin-bottom: 30px
     }
 
+    .hero-actions .btn {
+      width: 250px;
+      max-width: 100%;
+      min-width: 0;
+      justify-content: center
+    }
+
     /* SERVICES STRIP */
     .services-strip {
       background: var(--orange);
@@ -1907,8 +1914,7 @@
       }
 
       .hero-actions .btn {
-        width: 100%;
-        justify-content: center
+        width: 100%
       }
 
       .about-grid {
@@ -2122,33 +2128,33 @@
       }
     }
 
-    /* FIX 19: footer fully centred on small screens */
+    /* Keep footer content left-aligned on small screens */
     @media (max-width:600px) {
       .footer-top {
         grid-template-columns: 1fr;
         gap: 28px;
         padding: 44px 0 28px;
-        text-align: center
+        text-align: left
       }
 
       .footer-brand {
-        align-items: center
+        align-items: flex-start
       }
 
       .footer-desc {
-        margin: 0 auto
+        margin: 0
       }
 
       .footer-social {
-        justify-content: center
+        justify-content: flex-start
       }
 
       .footer-links {
-        align-items: center
+        align-items: flex-start
       }
 
       .footer-links li a {
-        justify-content: center
+        justify-content: flex-start
       }
 
       .footer-links li a:hover {
@@ -2156,18 +2162,19 @@
       }
 
       .footer-contact-list li {
-        justify-content: center;
+        justify-content: flex-start;
         text-align: left
       }
 
       .footer-bottom {
         flex-direction: column;
         gap: 6px;
-        text-align: center
+        align-items: flex-start;
+        text-align: left
       }
 
       .legal-links {
-        justify-content: center
+        justify-content: flex-start
       }
     }
 
@@ -2333,22 +2340,10 @@
             heat pump solutions, our experienced team delivers reliable workmanship to keep your property safe,
             comfortable and running efficiently.</p>
           <div class="hero-actions fade-up delay-4">
-            <a class="btn btn-primary" href="tel:+64224548403">Get A Call</a>
+            <a class="btn btn-primary" href="tel:+64224548403">Call Now</a>
             <a class="btn btn-outline" href="https://wa.me/64224548403" target="_blank"
               rel="noopener noreferrer">WhatsApp Now</a>
           </div>
-
-          <!-- GOOGLE REVIEWS (FIX 5: rating shown + links to reviews).
-               TODO: confirm the rating (5.0), the review count (360) and replace the link with your own Google "Share review link" -->
-          <a class="hero-google-reviews fade-up delay-5"
-            href="https://www.google.com/maps/search/?api=1&query=Revolt+Group+Electrical+%26+Ventilation+Sandringham+Auckland"
-            target="_blank" rel="noopener noreferrer"
-            aria-label="Rated 5.0 out of 5 from 360 Google reviews. Read our reviews on Google">
-            <div class="google-review-logo" aria-hidden="true">G</div>
-            <div class="google-review-text"><span>5.0 · From 360 Reviews</span></div>
-            <div class="google-review-stars" aria-hidden="true">
-              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-          </a>
         </div>
 
         <div class="contact-form">
