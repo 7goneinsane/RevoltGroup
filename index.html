@@ -560,6 +560,10 @@
       line-height: 1.75
     }
 
+    .footer-contact-list li:nth-child(3) {
+    margin-bottom: 22px;
+}
+
     .hero-actions {
       display: flex;
       align-items: center;
@@ -803,6 +807,16 @@
       background: var(--white)
     }
 
+    .why-us .container > div:first-child {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .why-us .section-desc {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
     .why-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -889,6 +903,11 @@
       font-weight: 900;
       line-height: 1;
       color: #fff
+    }
+
+    .stat-box-num-akl {
+      font-size: 32px;
+      line-height: 1.1;
     }
 
     .stat-box-num span {
@@ -1260,6 +1279,11 @@
       background: var(--light)
     }
 
+    .contact .container > div:first-child {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
     .contact-grid {
       display: grid;
       grid-template-columns: 1fr 1.4fr;
@@ -1538,12 +1562,12 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 14px
+      gap: 40px
     }
 
     .footer-contact-list li {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 10px;
       font-size: 14px;
       color: var(--t)
@@ -1992,6 +2016,13 @@
     }
 
     @media (max-width:768px) {
+
+      .hero-badge-dot {
+        display: none;
+    }
+    .hero-title{
+      text-align: center !important;
+    }
       .section {
         padding: 58px 0
       }
@@ -2038,6 +2069,11 @@
         gap: 18px
       }
 
+      .stat-box {
+        align-items: center;
+        text-align: center
+      }
+
       .stat-box-num {
         font-size: 34px
       }
@@ -2049,6 +2085,83 @@
       .work-arrow-next {
         right: 2px
       }
+
+      .work-slider-wrap {
+    position: relative;
+    margin-top: 30px;
+    overflow: hidden;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(28px, 4.2vw, 46px);
+    font-weight: 800;
+    color: var(--h);
+    text-transform: uppercase;
+    line-height: 1.15;
+    margin-bottom: 30px;
+}
+
+.process-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    position: relative;
+    margin-top: 0 !important;
+}
+
+  .why-us .container > div:first-child {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    
+
+    .services-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    gap: 12px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 101, 0, .12);
+    border: 1px solid rgba(255, 101, 0, .45);
+    padding: 8px 16px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.contact .container > div:first-child {
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+
+.footer-contact-list li:nth-child(3) {
+    margin-bottom:0px !important;
+}
+
+
     }
 
     /* Phone: single column */
@@ -2064,7 +2177,8 @@
       }
 
       .hero-desc {
-        font-size: 15px
+        font-size: 15px;
+        text-align: center;
       }
 
       .about-grid,
@@ -2072,6 +2186,19 @@
       .contact-grid {
         grid-template-columns: 1fr;
         gap: 32px
+      }
+
+      .about-grid > div:last-child {
+        text-align: center
+      }
+
+      .about-grid .section-desc {
+        margin-left: auto;
+        margin-right: auto
+      }
+
+      .about-list li {
+        justify-content: center
       }
 
       .services-grid,
@@ -2164,7 +2291,8 @@
 
       .footer-contact-list li {
         justify-content: flex-start;
-        text-align: left
+        text-align: left;
+        align-items: center;
       }
 
       .footer-bottom {
@@ -2562,13 +2690,14 @@
   <!-- WHY US -->
   <section class="why-us section" id="why-us">
     <div class="container">
+      <div>
+        <div class="tag">Why Choose Us</div>
+        <h2 class="section-title">THE REVOLT <span>DIFFERENCE</span></h2>
+        <p class="section-desc">We're not just another electrical company. We're your
+          neighbours, and we treat every job like it's our own home.</p>
+      </div>
       <div class="why-grid">
-        <div>
-          <div class="tag">Why Choose Us</div>
-          <h2 class="section-title">THE REVOLT <span>DIFFERENCE</span></h2>
-          <p class="section-desc" style="margin-bottom:40px">We're not just another electrical company. We're your
-            neighbours, and we treat every job like it's our own home.</p>
-          <div class="why-items">
+        <div class="why-items">
             <div class="why-item">
               <div class="why-item-icon"><svg fill="none" height="24" stroke="#FF6500" stroke-width="2"
                   viewBox="0 0 24 24" width="24" aria-hidden="true">
@@ -2618,7 +2747,6 @@
               </div>
             </div>
           </div>
-        </div>
         <!-- FIX 11: confirm these numbers are accurate before publishing -->
         <div class="stats-panel">
           <div class="stat-box">
@@ -2637,7 +2765,7 @@
             <div class="stat-box-divider"></div>
           </div>
           <div class="stat-box">
-            <div class="stat-box-num" style="font-size:32px;line-height:1.1;">AKL</div>
+            <div class="stat-box-num stat-box-num-akl">AKL</div>
             <div class="stat-box-label">Auckland Wide Coverage</div>
             <div class="stat-box-divider"></div>
           </div>
@@ -2856,7 +2984,6 @@
             <img alt="Revolt Group services flyer – tap to enlarge" src="Image/About-us.webp" loading="lazy"
               onclick="wlbOpenSrc(this.src, this.alt)" />
           </div>
-          <p class="about-zoom-hint">Tap the image to enlarge</p>
         </div>
         <div>
           <div class="tag">About Revolt Group</div>
@@ -2883,7 +3010,7 @@
   <!-- CONTACT (FIX 12: hours written the same way everywhere) -->
   <section class="contact section" id="contact">
     <div class="container">
-      <div style="margin-bottom:60px">
+      <div>
         <div class="tag">Get in Touch</div>
         <h2 class="section-title">CONTACT <span>US</span></h2>
       </div>
@@ -2999,8 +3126,8 @@
         <div>
           <div class="footer-col-title">Contact</div>
           <ul class="footer-contact-list">
-            <li>
-              <svg fill="none" height="14" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="14"
+            <li style="height:0 !important;">
+              <svg fill="none" height="20" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="20"
                 aria-hidden="true">
                 <path
                   d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z">
@@ -3008,24 +3135,24 @@
               </svg>
               <a class="flink" href="tel:+64224548403">+64 22 454 8403</a>
             </li>
-            <li>
-              <svg fill="none" height="14" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="14"
+            <li style="height:0 !important;">
+              <svg fill="none" height="20" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="20"
                 aria-hidden="true">
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                 <polyline points="22,6 12,13 2,6"></polyline>
               </svg>
               <a class="flink" href="mailto:info@revoltgroup.co.nz">info@revoltgroup.co.nz</a>
             </li>
-            <li>
-              <svg fill="none" height="14" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="14"
+            <li style="height:0 !important;">
+              <svg fill="none" height="20" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="20"
                 aria-hidden="true">
                 <circle cx="12" cy="12" r="10"></circle>
                 <polyline points="12 6 12 12 16 14"></polyline>
               </svg>
               Mon–Fri: 7am–6pm | Sat–Sun: 8am–4pm
             </li>
-            <li>
-              <svg fill="none" height="14" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="14"
+            <li style="height:0 !important;">
+              <svg fill="none" height="20" stroke="#FF6500" stroke-width="2" viewBox="0 0 24 24" width="20"
                 aria-hidden="true">
                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path>
                 <circle cx="12" cy="10" r="3"></circle>
